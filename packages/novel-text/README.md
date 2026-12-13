@@ -12,8 +12,8 @@
 ## 安裝
 
 ```bash
-# 使用 yarn
-yarn add novel-text
+# 使用 pnpm
+pnpm add novel-text
 
 # 使用 npm
 npm install novel-text

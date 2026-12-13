@@ -19,8 +19,8 @@
 ## 安裝
 
 ```bash
-# 使用 yarn
-yarn add @node-novel/local-rebuild-git
+# 使用 pnpm
+pnpm add @node-novel/local-rebuild-git
 
 # 使用 npm
 npm install @node-novel/local-rebuild-git

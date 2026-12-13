@@ -56,9 +56,6 @@ Node.js 小說文本處理工具集合 (Monorepo)
 
 ```bash
 # 安裝全部依賴
-yarn install
-
-# 或使用 pnpm
 pnpm install
 
 # 或使用 npm
@@ -68,7 +65,7 @@ npm install
 ## 安裝單一 Package
 
 ```bash
-yarn add <package-name>
+pnpm add <package-name>
 npm install <package-name>
 ```
 
@@ -110,7 +107,7 @@ let data = novelDiffFromLog({
 ### 環境需求
 
 - Node.js >= 18
-- Yarn >= 1.22 或 pnpm >= 8
+- pnpm >= 8
 - TypeScript 5.x
 
 ### 快速開始
@@ -121,13 +118,13 @@ git clone https://github.com/bluelovers/ws-node-novel.git
 cd ws-node-novel
 
 # 2. 安裝依賴
-yarn install
+pnpm install
 
 # 3. 執行測試
-yarn test
+pnpm test
 
 # 4. 建立所有 packages
-yarn build:all
+pnpm build:all
 ```
 
 ### 新增 Package
@@ -140,9 +137,9 @@ npx lerna create <package-name>
 ### 開發流程
 
 1. 在 `packages/` 目錄下建立或修改 package
-2. 確保所有測試通過：`yarn test`
-3. 確保程式碼風格一致：`yarn lint:all`
-4. 提交前執行：`yarn build:all`
+2. 確保所有測試通過：`pnpm test`
+3. 確保程式碼風格一致：`pnpm lint:all`
+4. 提交前執行：`pnpm build:all`
 
 ## 貢獻指南
 
@@ -208,7 +205,7 @@ SOFTWARE.
 
 ### 學習資源
 
-- [Yarn Workspaces 文件](https://yarnpkg.com/features/workspaces)
+- [pnpm Workspace 文件](https://pnpm.io/workspaces)
 - [Lerna 文件](https://lerna.js.org/)
 - [TypeScript 手冊](https://www.typescriptlang.org/docs/)
 

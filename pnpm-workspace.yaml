@@ -4,6 +4,8 @@ packages:
   # exclude packages that are inside test/ directories
   - '!**/test/**'
   - packages/@node-novel/*
+allowBuilds:
+  "@parcel/watcher": true
 publicHoistPattern:
   - "@lazy-cjk/*"
   - "@node-novel/*"

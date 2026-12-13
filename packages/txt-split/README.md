@@ -12,8 +12,8 @@
 ## 安裝
 
 ```bash
-# 使用 yarn
-yarn add @node-novel/txt-split
+# 使用 pnpm
+pnpm add @node-novel/txt-split
 
 # 使用 npm
 npm install @node-novel/txt-split
