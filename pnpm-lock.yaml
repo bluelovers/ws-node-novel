@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@lazy-assert/node-snapshot-serializers':
-        specifier: ^1.0.8
-        version: 1.0.8(ts-toolbelt@9.6.0)
+        specifier: ^1.0.10
+        version: 1.0.10(ts-toolbelt@9.6.0)
       fast-glob:
         specifier: ^3.3.3
         version: 3.3.3
@@ -848,8 +848,8 @@ packages:
   '@lazy-assert/jest-util@1.0.12':
     resolution: {integrity: sha512-lfY5NUuEjsanKgJHQl7ZbEHMkjYtO4rTty7IhzkowinN2Bjo3OXjrUfm20k4BRYOPNomGJJRaBF00eSUHcOKow==}
 
-  '@lazy-assert/node-snapshot-serializers@1.0.8':
-    resolution: {integrity: sha512-fnVVaBIN3bxG5TH9Evst5aehxWFmgLc0nC8ZN/X6cQpYKXHuabOdWGvMBl4YhVyNFEXKosssHEpaFoqnFoU1iw==}
+  '@lazy-assert/node-snapshot-serializers@1.0.10':
+    resolution: {integrity: sha512-EjleU/J+3r0r6Gv0kPNzKHEdVZl3PCKzo8Ok5hoxKn4Gdr8E3ny3ifASkLzl0gXlo3l78ff/jWbsrxZXc1V8XQ==}
 
   '@lazy-cjk/fullhalf-char-code@1.0.7':
     resolution: {integrity: sha512-Kl2HSik7q5TCqWQi+bBvW/XpI2CScOqm55Ok22j4QBACBlbTU/eHPBgZ1Zp0XuQAc+SyGNsC2TXfKK45bn4MaA==}
@@ -3463,7 +3463,7 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@lazy-assert/node-snapshot-serializers@1.0.8(ts-toolbelt@9.6.0)':
+  '@lazy-assert/node-snapshot-serializers@1.0.10(ts-toolbelt@9.6.0)':
     dependencies:
       '@types/node': 26.6.12
       ts-type: 3.0.28(ts-toolbelt@9.6.0)

@@ -82,7 +82,7 @@
   },
   "resolutions": {},
   "dependencies": {
-    "@lazy-assert/node-snapshot-serializers": "^1.0.8",
+    "@lazy-assert/node-snapshot-serializers": "^1.0.10",
     "fast-glob": "^3.3.3",
     "fs-extra": "^11.4.1",
     "is-plain-object": "^5.1.0",
