@@ -82,6 +82,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "marked": "<1 >=0.8.2"
   },
   "publishConfig": {

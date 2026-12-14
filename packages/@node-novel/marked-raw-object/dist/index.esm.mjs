@@ -8,9 +8,9 @@ class RawObject {
   }
   inspect() {
     let a = this[e] && this[e].type;
-    return "Raw" + this.getTypeof().replace(/^[a-z]/, (function(t) {
+    return "Raw" + this.getTypeof().replace(/^[a-z]/, function(t) {
       return t.toUpperCase();
-    })) + `(${t(this.getRawValue())}${a ? ", " + a : ""})`;
+    }) + `(${t(this.getRawValue())}${a ? ", " + a : ""})`;
   }
   [Symbol.for("nodejs.util.inspect.custom")]() {
     return this.inspect();
