@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.2](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@4.0.1...node-novel-info@4.0.2) (2026-12-14)
+
+
+
+### 🛠　Build System
+
+* update build ([4951f74](https://github.com/bluelovers/ws-node-novel/commit/4951f743ec85b472e7f90a1214eb253e66a5f998))
+
+
+### ♻️　Chores
+
+* sync version ([adbc1b7](https://github.com/bluelovers/ws-node-novel/commit/adbc1b781c6dfffe052f38ccefd387b279712b47))
+
+
 ## [4.0.1](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@4.0.0...node-novel-info@4.0.1) (2026-12-14)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/md-loader",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "支援 Front Matter 的 node-novel-info / mdconf",
   "keywords": [
     "@node-novel",
@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
-    "node-novel-info": "^4.0.1",
+    "node-novel-info": "^4.0.2",
     "tslib": "^2.9.1"
   },
   "publishConfig": {

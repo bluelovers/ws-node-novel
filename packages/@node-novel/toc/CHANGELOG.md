@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.2](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/toc@2.0.1...@node-novel/toc@2.0.2) (2026-12-14)
+
+
+
+### ✨　Features
+
+* **@node-novel/toc:** 新增 fs-iconv 依賴 ([9867808](https://github.com/bluelovers/ws-node-novel/commit/9867808e94ac6de75aca288441446af730ef94e0))
+
+
+### 🛠　Build System
+
+* update build ([4951f74](https://github.com/bluelovers/ws-node-novel/commit/4951f743ec85b472e7f90a1214eb253e66a5f998))
+
+
 ## [2.0.1](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/toc@2.0.0...@node-novel/toc@2.0.1) (2026-12-14)
 
 

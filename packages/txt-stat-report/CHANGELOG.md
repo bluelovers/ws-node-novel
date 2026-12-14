@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.2](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-stat-report@2.0.1...@node-novel/txt-stat-report@2.0.2) (2026-12-14)
+
+
+
+### 🛠　Build System
+
+* update build ([4951f74](https://github.com/bluelovers/ws-node-novel/commit/4951f743ec85b472e7f90a1214eb253e66a5f998))
+
+
 ## [2.0.1](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-stat-report@2.0.0...@node-novel/txt-stat-report@2.0.1) (2026-12-14)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/parse-txt-tag",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "private": false,
   "description": "分析 node-novel 風格的 txt",
   "keywords": [
