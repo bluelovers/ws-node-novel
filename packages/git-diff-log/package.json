@@ -82,6 +82,7 @@
   },
   "dependencies": {
     "@lazy-array/array-hyper-unique-decorator": "^1.0.5",
+    "array-hyper-unique": "^2.1.10",
     "git-diff-from": "^2.0.3",
     "ts-type": "^3.0.28",
     "upath2": "^3.1.29"

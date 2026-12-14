@@ -2,7 +2,7 @@
  * Created by user on 2019/6/18.
  */
 import { IListFileRow, IListMain, IListMainRow, INovelDiffFromLog } from './index';
-import { ArrayUniqueDecorator } from '@lazy-array/array-hyper-unique-decorator';
+import { array_unique } from 'array-hyper-unique';
 
 export class NovelDiffFromLogParser
 {
@@ -26,38 +26,34 @@ export class NovelDiffFromLogParser
 	/**
 	 * 回傳所有 pathMain 列表
 	 */
-	@ArrayUniqueDecorator()
 	pathMains()
 	{
-		return Object.keys(this.data.list);
+		return array_unique(Object.keys(this.data.list));
 	}
 
 	/**
 	 * 回傳所有 novelID 列表
 	 */
-	@ArrayUniqueDecorator()
 	novelIDs()
 	{
-		return NovelDiffFromLogParser.novelIDs(this.data.list)
+		return array_unique(NovelDiffFromLogParser.novelIDs(this.data.list))
 	}
 
 	/**
 	 * 回傳所有檔案列表
 	 */
-	@ArrayUniqueDecorator()
 	files(filter?: (value: IListFileRow) => boolean)
 	{
-		return NovelDiffFromLogParser.files(this.data.list, filter)
+		return array_unique(NovelDiffFromLogParser.files(this.data.list, filter))
 	}
 
-	@ArrayUniqueDecorator()
 	static novelIDs(list: INovelDiffFromLog["list"])
 	{
-		return Object.values(list)
+		return array_unique(Object.values(list)
 			.reduce((a, b) => {
 				a.push(...Object.keys(b));
 				return a;
-			}, [] as string[])
+			}, [] as string[]))
 	}
 
 	static filterFiles(list: IListFileRow[], filter: (value: IListFileRow) => boolean)
@@ -65,10 +61,9 @@ export class NovelDiffFromLogParser
 		return list.filter(filter)
 	}
 
-	@ArrayUniqueDecorator()
 	static files(list: INovelDiffFromLog["list"], filter?: (value: IListFileRow) => boolean)
 	{
-		let ls = Object.values(list)
+		let ls = array_unique(Object.values(list)
 			.reduce((ls, listTop) => {
 
 				Object.values(listTop)
@@ -78,7 +73,7 @@ export class NovelDiffFromLogParser
 				;
 
 				return ls;
-			}, [] as IListFileRow[]);
+			}, [] as IListFileRow[]));
 
 		if (filter)
 		{
