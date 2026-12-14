@@ -111,7 +111,6 @@
     "jest": "^30.5.2",
     "jest-file-snapshot2": "^0.5.21",
     "markdown-it": "^15.0.3",
-    "regexp-cjk": "^4.0.3",
     "regexp-cjk-plugin-escape-unicode-property": "^2.0.0",
     "regexp-cjk-plugin-extra": "^2.0.0",
     "ts-jest": "^29.4.15"

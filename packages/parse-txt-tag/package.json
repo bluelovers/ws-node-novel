@@ -45,14 +45,17 @@
     "preversion": "pnpm run test",
     "prepublishOnly_": "pnpm run ncu && pnpm run sort-package-json && pnpm run test",
     "postpublish_": "git commit -m \"chore(release): publish\" .",
-    "ncu": "npx yarn-tool ncu -u",
-    "sort-package-json": "npx yarn-tool sort",
+    "ncu": "yarn-tool ncu -u",
+    "sort-package-json": "yarn-tool sort",
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
     "@lazy-cjk/fullhalf": "^1.0.4",
     "ts-type": "^3.0.28",
     "tslib": "^2.9.1"
+  },
+  "devDependencies": {
+    "regexp-cjk": "^4.0.3"
   },
   "publishConfig": {
     "access": "public"

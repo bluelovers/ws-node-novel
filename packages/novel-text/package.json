@@ -58,8 +58,8 @@
     "_publish": "npm publish",
     "postpublish_": "git commit -m \"chore(release): publish\" .",
     "local-link": "npm link str-util",
-    "ncu": "npx yarn-tool ncu -u",
-    "sort-package-json": "npx yarn-tool sort",
+    "ncu": "yarn-tool ncu -u",
+    "sort-package-json": "yarn-tool sort",
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {

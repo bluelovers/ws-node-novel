@@ -87,9 +87,6 @@ importers:
       markdown-it:
         specifier: ^15.0.3
         version: 15.0.3
-      regexp-cjk:
-        specifier: ^4.0.3
-        version: 4.0.3(ts-toolbelt@9.6.0)
       regexp-cjk-plugin-escape-unicode-property:
         specifier: ^2.0.0
         version: 2.0.0(regexp-cjk@4.0.3(ts-toolbelt@9.6.0))(regexp-parser-event@2.0.0(ts-toolbelt@9.6.0))
@@ -446,6 +443,10 @@ importers:
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
+    devDependencies:
+      regexp-cjk:
+        specifier: ^4.0.3
+        version: 4.0.3(ts-toolbelt@9.6.0)
 
   packages/txt-split:
     dependencies:

@@ -81,8 +81,8 @@
     "postpublish": "echo postpublish",
     "postpublish_": "git commit -m \"chore(release): publish\" .",
     "postpublishOnly": "echo postpublishOnly",
-    "ncu": "npx yarn-tool ncu -u",
-    "sort-package-json": "npx yarn-tool sort",
+    "ncu": "yarn-tool ncu -u",
+    "sort-package-json": "yarn-tool sort",
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
