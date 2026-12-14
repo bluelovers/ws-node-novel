@@ -201,6 +201,12 @@ importers:
 
   packages/layout:
     dependencies:
+      '@lazy-cjk/str-util-normalize':
+        specifier: ^1.0.7
+        version: 1.0.7
+      '@lazy-cjk/str-util-trim':
+        specifier: ^1.0.7
+        version: 1.0.7
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
@@ -367,12 +373,21 @@ importers:
 
   packages/node-novel-normalize:
     dependencies:
+      '@lazy-cjk/fullhalf':
+        specifier: ^1.0.4
+        version: 1.0.4
       '@lazy-cjk/novel-filename':
         specifier: ^2.0.3
         version: 2.0.3(ts-toolbelt@9.6.0)
+      '@lazy-cjk/str-util-trim':
+        specifier: ^1.0.7
+        version: 1.0.7
       '@lazy-cjk/zh-slugify':
         specifier: ^2.0.3
         version: 2.0.3(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh2num':
+        specifier: ^1.0.5
+        version: 1.0.5(ts-toolbelt@9.6.0)
       normalize-num:
         specifier: ^1.0.19
         version: 1.0.19
@@ -388,6 +403,10 @@ importers:
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
+    devDependencies:
+      '@node-novel/normalize':
+        specifier: ^2.0.0
+        version: link:../node-novel-normalize
 
   packages/novel-text:
     dependencies:
@@ -891,14 +910,8 @@ packages:
   '@lazy-cjk/str-util-char-code-at@1.0.7':
     resolution: {integrity: sha512-0ttXrZE0VC38qR1zmbZvEogsMasGWwvIJhPyQ0fZxjbl9GHc9O/Rwpv5Wuwf/fQHvO5+FUMLdLrg/wV/LU4w/g==}
 
-  '@lazy-cjk/str-util-normalize@1.0.1':
-    resolution: {integrity: sha512-hMLMiiI3Mg4ovAQ5eFdgWSxgnwK8GF1TVCpR+id9edoBh72lVk7oKYFZKxe5hnWHhGXL4qagcvDrUOhDmvxmGg==}
-
   '@lazy-cjk/str-util-normalize@1.0.7':
     resolution: {integrity: sha512-3oNZodo4b3m/sgy8Mso7bw1vvLywSBrB+A8NFiWZA7HZKDroSbwUAcxp68njiRE4VlpQuXrWwd4vaeHN1QLDvQ==}
-
-  '@lazy-cjk/str-util-trim@1.0.1':
-    resolution: {integrity: sha512-DQOR2eMIhckXQM4wcyImT27uKD4hQuUPaBskSsH9fAa9+PQu5Z+9ATmbnFM80JTDxJZ/l/vA/YKOO3iQFcBNCA==}
 
   '@lazy-cjk/str-util-trim@1.0.7':
     resolution: {integrity: sha512-9saQ+qH+tetZwpohkkjvnzg7FxfuEUqCUL2rpJPMu03vBvd+c1pe8IHe7VGtZl1aCR2rXmrkOk4nMMEweuvfjQ==}
@@ -944,9 +957,6 @@ packages:
 
   '@lazy-cjk/zh-table-list@2.0.3':
     resolution: {integrity: sha512-UR+k+dyDIJjRi8pku/jCPGxYAKQUZbH9VuujXya/LPlnza4IEjnmw5kEOtiLV3fuSMy6RRtKkIoNefwjgu2x3A==}
-
-  '@lazy-cjk/zh2num@1.0.2':
-    resolution: {integrity: sha512-fKxPKWZ/eNYqDBtBYkPxzuFgJW36U77Djw6HS6fK61mylcVwC5lo/8jsnWcG5H0ubSK8HBeRp7wSsPchzXOA/Q==}
 
   '@lazy-cjk/zh2num@1.0.5':
     resolution: {integrity: sha512-JJpyinCTDAmJepytEAMzNA8ivD9JnCVdLbGtcNCFgfYSy7CJlE0KgUcIwI6E3AmBYOn7Ml3teVc24cYOjB9Hhw==}
@@ -3606,11 +3616,7 @@ snapshots:
 
   '@lazy-cjk/str-util-char-code-at@1.0.7': {}
 
-  '@lazy-cjk/str-util-normalize@1.0.1': {}
-
   '@lazy-cjk/str-util-normalize@1.0.7': {}
-
-  '@lazy-cjk/str-util-trim@1.0.1': {}
 
   '@lazy-cjk/str-util-trim@1.0.7': {}
 
@@ -3727,13 +3733,6 @@ snapshots:
       array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
       tslib: 2.9.1
       uni-string: 2.0.10
-    transitivePeerDependencies:
-      - ts-toolbelt
-
-  '@lazy-cjk/zh2num@1.0.2(ts-toolbelt@9.6.0)':
-    dependencies:
-      '@lazy-cjk/japanese': 1.2.37(ts-toolbelt@9.6.0)
-      chinese-parseint2: 2.0.6
     transitivePeerDependencies:
       - ts-toolbelt
 
@@ -5862,9 +5861,9 @@ snapshots:
       '@lazy-cjk/jp-table-comparison': 1.0.32(ts-toolbelt@9.6.0)
       '@lazy-cjk/jp-table-convert': 1.0.52(ts-toolbelt@9.6.0)
       '@lazy-cjk/str-util-char-code-at': 1.0.1
-      '@lazy-cjk/str-util-normalize': 1.0.1
-      '@lazy-cjk/str-util-trim': 1.0.1
-      '@lazy-cjk/zh2num': 1.0.2(ts-toolbelt@9.6.0)
+      '@lazy-cjk/str-util-normalize': 1.0.7
+      '@lazy-cjk/str-util-trim': 1.0.7
+      '@lazy-cjk/zh2num': 1.0.5(ts-toolbelt@9.6.0)
       chinese-parseint2: 2.0.6
       cjk-conv: 1.2.150(ts-toolbelt@9.6.0)
       deepmerge: 4.3.1

@@ -64,6 +64,8 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
+    "@lazy-cjk/str-util-normalize": "^1.0.7",
+    "@lazy-cjk/str-util-trim": "^1.0.7",
     "array-hyper-unique": "^2.1.10",
     "blank-line": "^2.0.14",
     "crlf-normalize": "^1.0.26",

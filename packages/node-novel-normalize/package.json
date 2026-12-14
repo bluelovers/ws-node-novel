@@ -86,8 +86,11 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
+    "@lazy-cjk/fullhalf": "^1.0.4",
     "@lazy-cjk/novel-filename": "^2.0.3",
+    "@lazy-cjk/str-util-trim": "^1.0.7",
     "@lazy-cjk/zh-slugify": "^2.0.3",
+    "@lazy-cjk/zh2num": "^1.0.5",
     "normalize-num": "^1.0.19",
     "str-util": "^3.0.5"
   },
