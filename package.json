@@ -90,6 +90,7 @@
     "lodash-decorators": "^6.0.1",
     "marked": "<1 >=0.8.2",
     "tslib": "^2.9.1",
+    "undici-types": "^8.14.1",
     "upath2": "^3.1.29"
   },
   "devDependencies": {

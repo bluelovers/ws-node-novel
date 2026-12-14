@@ -32,6 +32,9 @@ importers:
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
+      undici-types:
+        specifier: ^8.14.1
+        version: 8.14.1
       upath2:
         specifier: ^3.1.29
         version: 3.1.29(ts-toolbelt@9.6.0)
@@ -99,6 +102,9 @@ importers:
 
   packages/@node-novel/marked-raw-object:
     devDependencies:
+      '@types/node':
+        specifier: ^26.6.12
+        version: 26.6.12
       marked:
         specifier: <1 >=0.8.2
         version: 0.8.2
@@ -306,9 +312,16 @@ importers:
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
+    devDependencies:
+      '@bluelovers/fast-glob':
+        specifier: ^3.0.4
+        version: 3.0.4
 
   packages/node-novel-info:
     dependencies:
+      '@node-novel/marked-raw-object':
+        specifier: ^1.0.0
+        version: link:../@node-novel/marked-raw-object
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
@@ -2803,6 +2816,9 @@ packages:
     resolution: {integrity: sha512-v3Xu+yuwBXisp6QYTcH4UbH+xYJXqnq2m/LtQVWKWzYc1iehYnLixoQDN9FH6/j9/oybfd6W9Ghwkl8+UMKTKQ==}
     engines: {node: '>=0.8.0'}
     hasBin: true
+
+  undici-types@8.14.1:
+    resolution: {integrity: sha512-yzyRonQ9qjBl2nyeY0t5/7K6j54Liqfi7zPRCn+GH1a+sIAUG+PMatjpIeKyZKgphmKmvtl5nX7xa3J6RJMqgQ==}
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
@@ -6039,6 +6055,8 @@ snapshots:
 
   uglify-js@3.19.3:
     optional: true
+
+  undici-types@8.14.1: {}
 
   undici-types@8.9.0: {}
 

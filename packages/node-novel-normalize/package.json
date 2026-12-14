@@ -72,7 +72,6 @@
     "version": "echo version",
     "postversion": "echo postversion",
     "prepublish": "echo prepublish",
-    "prepublish:lockfile": "npx sync-lockfile .",
     "prepare": "echo prepare",
     "prepublishOnly": "echo prepublishOnly",
     "prepack": "echo prepack",
