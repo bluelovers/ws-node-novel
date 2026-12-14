@@ -454,7 +454,7 @@ importers:
         specifier: ^1.0.5
         version: 1.0.5(ts-toolbelt@9.6.0)
       '@node-novel/layout':
-        specifier: ^3.0.1
+        specifier: ^3.0.2
         version: link:../layout
       bluebird:
         specifier: ^3.7.2
