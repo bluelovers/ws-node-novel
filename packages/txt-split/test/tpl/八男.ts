@@ -7,6 +7,8 @@ import { IOptions, IOptionsRequired, IOptionsRequiredUser } from '../../lib/inte
 
 import { console } from '../util';
 
+export const tplFile = '八男1-151.txt';
+
 export const tplOptions: IOptionsRequiredUser = {
 
 	/**
@@ -161,7 +163,7 @@ export const tplOptions: IOptionsRequiredUser = {
 
 	beforeStart(options)
 	{
-		console.dir(options);
+		// console.dir(options);
 	},
 
 };
