@@ -2,6 +2,7 @@
 
 Please see the individual package changelogs for what's new:
 
+* 🌏 [`@node-novel/marked-raw-object`](./packages/@node-novel/marked-raw-object/CHANGELOG.md "packages/@node-novel/marked-raw-object") *packages/@node-novel/marked-raw-object*
 * 🌏 [`@node-novel/toc`](./packages/@node-novel/toc/CHANGELOG.md "packages/@node-novel/toc") *packages/@node-novel/toc*
 * 🌏 [`@node-novel/cache-loader`](./packages/cache-loader/CHANGELOG.md "packages/cache-loader") *packages/cache-loader*
 * 🌏 [`@node-novel/git-diff-log`](./packages/git-diff-log/CHANGELOG.md "packages/git-diff-log") *packages/git-diff-log*
