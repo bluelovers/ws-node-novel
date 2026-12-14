@@ -60,6 +60,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
+    "@node-novel/marked-raw-object": "^1.0.0",
     "array-hyper-unique": "^2.1.10",
     "chai": "<5 >=4.4.1",
     "crlf-normalize": "^1.0.26",

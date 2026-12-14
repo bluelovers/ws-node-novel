@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import fs from 'fs-extra';
 import { join } from 'path';
 import NodeNovelInfo from '../class';
@@ -8,45 +10,45 @@ describe(`README2.md`, () =>
 
 	let actual = NodeNovelInfo.createFromString(md);
 
-	test(`createFromString`, () =>
+	test(`createFromString`, (t: test.TestContext) =>
 	{
-		expect(actual).toMatchSnapshot();
+		t.assert.snapshot(actual);
 
 	});
 
-	test(`title`, () =>
+	test(`title`, (t: test.TestContext) =>
 	{
-		expect(actual.title()).toMatchSnapshot();
+		t.assert.snapshot(actual.title());
 
 	});
 
-	test(`titles`, () =>
+	test(`titles`, (t: test.TestContext) =>
 	{
-		expect(actual.titles()).toMatchSnapshot();
+		t.assert.snapshot(actual.titles());
 
 	});
 
-	test(`illusts`, () =>
+	test(`illusts`, (t: test.TestContext) =>
 	{
-		expect(actual.illusts()).toMatchSnapshot();
+		t.assert.snapshot(actual.illusts());
 
 	});
 
-	test(`authors`, () =>
+	test(`authors`, (t: test.TestContext) =>
 	{
-		expect(actual.authors()).toMatchSnapshot();
+		t.assert.snapshot(actual.authors());
 
 	});
 
-	test(`sources`, () =>
+	test(`sources`, (t: test.TestContext) =>
 	{
-		expect(actual.sources()).toMatchSnapshot();
+		t.assert.snapshot(actual.sources());
 
 	});
 
-	test(`sites`, () =>
+	test(`sites`, (t: test.TestContext) =>
 	{
-		expect(actual.sites()).toMatchSnapshot();
+		t.assert.snapshot(actual.sites());
 	});
 
 })
