@@ -1,0 +1,470 @@
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for blocks > should match expected output with no options 1`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for blocks > should match expected output with no options 2`] = `
+"# styles\\n\\n  Just some example styles:\\n\\n\`\`\`\\nbody {\\n  padding: 50px;\\n}\\n\`\`\`\\n And some styles for buttons:\\n\\n\`\`\`\\nbutton {\\n  padding: 5px 10px;\\n}\\n\`\`\`\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for blocks > should match expected output with no options 3`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for blocks > should match expected output with no options 4`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for code > should match expected output with no options 1`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for code > should match expected output with no options 2`] = `
+"# styles\\n\\n  Just some example styles:\\n\\n\`\`\`scss\\nbody {\\n  padding: 50px;\\n}\\n\`\`\`\\n And some styles for buttons:\\n\\n\`\`\`css\\nbutton {\\n  padding: 5px 10px;\\n}\\n\`\`\`\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for code > should match expected output with no options 3`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for code > should match expected output with no options 4`] = `
+{
+  "styles": [
+    "body {\\n  padding: 50px;\\n}",
+    "button {\\n  padding: 5px 10px;\\n}"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for complex > should match expected output with no options 1`] = `
+{
+  "defaults": {
+    "upload": {
+      "max": "200mb",
+      "dir": "/tmp",
+      "thumbnail sizes": [
+        "50x50",
+        "300x300",
+        "600x600",
+        "900x900"
+      ]
+    },
+    "s3": {
+      "api key": "111111",
+      "secret": "222222",
+      "buckets": {
+        "avatars": "myapp-avatars",
+        "assets": "myapp-assets",
+        "files": "myapp-files"
+      }
+    }
+  },
+  "production": {
+    "upload": {
+      "max": "200mb"
+    },
+    "sites": [
+      {
+        "hostname": "google.com",
+        "build": "passing",
+        "coverage": "94%"
+      },
+      {
+        "hostname": "facebook.com",
+        "build": "passing",
+        "coverage": "97%"
+      },
+      {
+        "hostname": "twitter.com",
+        "build": "failed",
+        "coverage": "81%"
+      },
+      {
+        "hostname": "myspace.com",
+        "build": "unkown",
+        "coverage": "0%"
+      }
+    ]
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for complex > should match expected output with no options 2`] = `
+"# defaults\\n\\n## upload\\n\\n- max: 200mb\\n- dir: /tmp\\n\\n### thumbnail sizes\\n\\n- 50x50\\n- 300x300\\n- 600x600\\n- 900x900\\n\\n## s3\\n\\n- api key: 111111\\n- secret: 222222\\n\\n### buckets\\n\\n- avatars: myapp-avatars\\n- assets: myapp-assets\\n- files: myapp-files\\n\\n# production\\n\\n## upload\\n\\n- max: 200mb\\n\\n## sites\\n\\n### 0\\n\\n- hostname: google.com\\n- build: passing\\n- coverage: 94%\\n### 1\\n\\n- hostname: facebook.com\\n- build: passing\\n- coverage: 97%\\n### 2\\n\\n- hostname: twitter.com\\n- build: failed\\n- coverage: 81%\\n### 3\\n\\n- hostname: myspace.com\\n- build: unkown\\n- coverage: 0%\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for complex > should match expected output with no options 3`] = `
+{
+  "defaults": {
+    "upload": {
+      "max": "200mb",
+      "dir": "/tmp",
+      "thumbnail sizes": [
+        "50x50",
+        "300x300",
+        "600x600",
+        "900x900"
+      ]
+    },
+    "s3": {
+      "api key": "111111",
+      "secret": "222222",
+      "buckets": {
+        "avatars": "myapp-avatars",
+        "assets": "myapp-assets",
+        "files": "myapp-files"
+      }
+    }
+  },
+  "production": {
+    "upload": {
+      "max": "200mb"
+    },
+    "sites": [
+      {
+        "hostname": "google.com",
+        "build": "passing",
+        "coverage": "94%"
+      },
+      {
+        "hostname": "facebook.com",
+        "build": "passing",
+        "coverage": "97%"
+      },
+      {
+        "hostname": "twitter.com",
+        "build": "failed",
+        "coverage": "81%"
+      },
+      {
+        "hostname": "myspace.com",
+        "build": "unkown",
+        "coverage": "0%"
+      }
+    ]
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for complex > should match expected output with no options 4`] = `
+{
+  "defaults": {
+    "upload": {
+      "max": "200mb",
+      "dir": "/tmp",
+      "thumbnail sizes": [
+        "50x50",
+        "300x300",
+        "600x600",
+        "900x900"
+      ]
+    },
+    "s3": {
+      "api key": "111111",
+      "secret": "222222",
+      "buckets": {
+        "avatars": "myapp-avatars",
+        "assets": "myapp-assets",
+        "files": "myapp-files"
+      }
+    }
+  },
+  "production": {
+    "upload": {
+      "max": "200mb"
+    },
+    "sites": [
+      {
+        "hostname": "google.com",
+        "build": "passing",
+        "coverage": "94%"
+      },
+      {
+        "hostname": "facebook.com",
+        "build": "passing",
+        "coverage": "97%"
+      },
+      {
+        "hostname": "twitter.com",
+        "build": "failed",
+        "coverage": "81%"
+      },
+      {
+        "hostname": "myspace.com",
+        "build": "unkown",
+        "coverage": "0%"
+      }
+    ]
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for empty > should match expected output with no options 1`] = `
+{}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for empty > should match expected output with no options 2`] = `
+"\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for empty > should match expected output with no options 3`] = `
+{}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for empty > should match expected output with no options 4`] = `
+{}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html > should match expected output with no options 1`] = `
+{
+  "html": [
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html > should match expected output with no options 2`] = `
+"# html\\n\\n<!-- js\\n111111111\\n<br/>\\n-->\\n\`\`\`\\n2222\\n\`\`\`\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html > should match expected output with no options 3`] = `
+{
+  "html": [
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html > should match expected output with no options 4`] = `
+{
+  "html": [
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html2 > should match expected output with no options 1`] = `
+{
+  "html": [
+    "777",
+    "789",
+    "3333\\n\\n\\n\\n\\n444\\n\\n444",
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "111",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html2 > should match expected output with no options 2`] = `
+"# html\\n\\n555555555555555\\n\\n\`\`\`\\n777\\n\`\`\`\\n\`\`\`\\n789\\n\`\`\`\\n\`\`\`\\n3333\\n\\n\\n\\n\\n444\\n\\n444\\n\`\`\`\\n555\\n\\n66\\n\\n777\\n\\n888\\n\\n999\\n\\n444\\n\\n<!-- js\\n111111111\\n<br/>\\n-->\\n\`\`\`\\n111\\n\`\`\`\\n\`\`\`\\n2222\\n\`\`\`\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html2 > should match expected output with no options 3`] = `
+{
+  "html": [
+    "777",
+    "789",
+    "3333\\n\\n\\n\\n\\n444\\n\\n444",
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "111",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for html2 > should match expected output with no options 4`] = `
+{
+  "html": [
+    "777",
+    "789",
+    "3333\\n\\n\\n\\n\\n444\\n\\n444",
+    "<!-- js\\n111111111\\n<br/>\\n-->",
+    "111",
+    "2222"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for link > should match expected output with no options 1`] = `
+{
+  "link": [
+    "[dip.jp](https://narou18.dip.jp/search.php?text=n0153ce&novel=all&genre=all&new_genre=all&length=0&down=0&up=100) - 小説家になろう　更新情報検索",
+    "[我的同学是姬骑士吧](https://tieba.baidu.com/f?kw=%E6%88%91%E7%9A%84%E5%90%8C%E5%AD%A6%E6%98%AF%E5%A7%AC%E9%AA%91%E5%A3%AB&ie=utf-8 \\"我的同学是姬骑士\\")",
+    "[姫騎士がクラスメート！　THE COMIC](http://www.comic-valkyrie.com/modules/web_valkyrie/classmate/)",
+    "https://www.lightnovel.cn/forum.php?mod=viewthread&tid=922044"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for link > should match expected output with no options 2`] = `
+"# link\\n\\n- [dip.jp](https://narou18.dip.jp/search.php?text=n0153ce&novel=all&genre=all&new_genre=all&length=0&down=0&up=100) - 小説家になろう　更新情報検索\\n- [我的同学是姬骑士吧](https://tieba.baidu.com/f?kw=%E6%88%91%E7%9A%84%E5%90%8C%E5%AD%A6%E6%98%AF%E5%A7%AC%E9%AA%91%E5%A3%AB&ie=utf-8 \\"我的同学是姬骑士\\")\\n- [姫騎士がクラスメート！　THE COMIC](http://www.comic-valkyrie.com/modules/web_valkyrie/classmate/)\\n- https://www.lightnovel.cn/forum.php?mod=viewthread&tid=922044\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for link > should match expected output with no options 3`] = `
+{
+  "link": [
+    "[dip.jp](https://narou18.dip.jp/search.php?text=n0153ce&novel=all&genre=all&new_genre=all&length=0&down=0&up=100) - 小説家になろう　更新情報検索",
+    "[我的同学是姬骑士吧](https://tieba.baidu.com/f?kw=%E6%88%91%E7%9A%84%E5%90%8C%E5%AD%A6%E6%98%AF%E5%A7%AC%E9%AA%91%E5%A3%AB&ie=utf-8 \\"我的同学是姬骑士\\")",
+    "[姫騎士がクラスメート！　THE COMIC](http://www.comic-valkyrie.com/modules/web_valkyrie/classmate/)",
+    "https://www.lightnovel.cn/forum.php?mod=viewthread&tid=922044"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for link > should match expected output with no options 4`] = `
+{
+  "link": [
+    "[dip.jp](https://narou18.dip.jp/search.php?text=n0153ce&novel=all&genre=all&new_genre=all&length=0&down=0&up=100) - 小説家になろう　更新情報検索",
+    "[我的同学是姬骑士吧](https://tieba.baidu.com/f?kw=%E6%88%91%E7%9A%84%E5%90%8C%E5%AD%A6%E6%98%AF%E5%A7%AC%E9%AA%91%E5%A3%AB&ie=utf-8 \\"我的同学是姬骑士\\")",
+    "[姫騎士がクラスメート！　THE COMIC](http://www.comic-valkyrie.com/modules/web_valkyrie/classmate/)",
+    "https://www.lightnovel.cn/forum.php?mod=viewthread&tid=922044"
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for simple > should match expected output with no options 1`] = `
+{
+  "uploads": {
+    "max": "200mb",
+    "min": "1kb",
+    "dir": "/tmp/uploads"
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for simple > should match expected output with no options 2`] = `
+"# uploads\\n\\n- max: 200mb\\n- min: 1kb\\n- dir: /tmp/uploads\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for simple > should match expected output with no options 3`] = `
+{
+  "uploads": {
+    "max": "200mb",
+    "min": "1kb",
+    "dir": "/tmp/uploads"
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for simple > should match expected output with no options 4`] = `
+{
+  "uploads": {
+    "max": "200mb",
+    "min": "1kb",
+    "dir": "/tmp/uploads"
+  }
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for table > should match expected output with no options 1`] = `
+{
+  "sites": [
+    {
+      "host": "google.com",
+      "build": "passing",
+      "coverage": "94%"
+    },
+    {
+      "host": "facebook.com",
+      "build": "passing",
+      "coverage": "97%"
+    },
+    {
+      "host": "twitter.com",
+      "build": "failed",
+      "coverage": "81%"
+    },
+    {
+      "host": "myspace.com",
+      "build": "unkown",
+      "coverage": "0%"
+    }
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for table > should match expected output with no options 2`] = `
+"# sites\\n\\n## 0\\n\\n- host: google.com\\n- build: passing\\n- coverage: 94%\\n## 1\\n\\n- host: facebook.com\\n- build: passing\\n- coverage: 97%\\n## 2\\n\\n- host: twitter.com\\n- build: failed\\n- coverage: 81%\\n## 3\\n\\n- host: myspace.com\\n- build: unkown\\n- coverage: 0%\\n"
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for table > should match expected output with no options 3`] = `
+{
+  "sites": [
+    {
+      "host": "google.com",
+      "build": "passing",
+      "coverage": "94%"
+    },
+    {
+      "host": "facebook.com",
+      "build": "passing",
+      "coverage": "97%"
+    },
+    {
+      "host": "twitter.com",
+      "build": "failed",
+      "coverage": "81%"
+    },
+    {
+      "host": "myspace.com",
+      "build": "unkown",
+      "coverage": "0%"
+    }
+  ]
+}
+`;
+
+exports[`mdconf integration tests > should pass integration tests > Test Case(s) for table > should match expected output with no options 4`] = `
+{
+  "sites": [
+    {
+      "host": "google.com",
+      "build": "passing",
+      "coverage": "94%"
+    },
+    {
+      "host": "facebook.com",
+      "build": "passing",
+      "coverage": "97%"
+    },
+    {
+      "host": "twitter.com",
+      "build": "failed",
+      "coverage": "81%"
+    },
+    {
+      "host": "myspace.com",
+      "build": "unkown",
+      "coverage": "0%"
+    }
+  ]
+}
+`;

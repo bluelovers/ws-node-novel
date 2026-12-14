@@ -1,12 +1,33 @@
+/// <reference types="node" />
+import { describe, it, test } from 'node:test';
+import { AssertionError } from 'node:assert';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import * as testUtils from './test-utils';
-import mdconf, { RawObject } from '../index';
+import { RawObject, stringify } from '../index';
 import { parse } from '../core';
 import { getTestCasesSync } from './test-utils';
-import { toMatchFile } from 'jest-file-snapshot2';
 import { __ROOT_TEST_MDCONF } from '../../../__root_ws';
-import { join } from 'path';
+import { dirname, join } from 'path';
 
-expect.extend({ toMatchFile });
+// 檔案快照：檔案不存在時寫入作為基準，存在時嚴格比對內容
+test.assert.register('toMatchFile', (actual: string, file: string) =>
+{
+	if (!existsSync(file))
+	{
+		mkdirSync(dirname(file), { recursive: true });
+		writeFileSync(file, actual);
+		return;
+	}
+
+	const expected = readFileSync(file, 'utf8');
+
+	if (expected !== actual)
+	{
+		throw new AssertionError({
+			message: `output does not match file snapshot: ${file}`,
+		});
+	}
+});
 
 describe(`mdconf integration tests`, () =>
 {
@@ -18,26 +39,26 @@ describe(`mdconf integration tests`, () =>
 		{
 			describe('Test Case(s) for ' + testCase.testName, function ()
 			{
-				it('should match expected output with no options', () =>
+				it('should match expected output with no options', (t: test.TestContext) =>
 				{
 					let data = parse(testCase.md);
 
-					expect(data).toMatchSnapshot();
+					t.assert.snapshot(data);
 
-					let output = mdconf.stringify(data);
+					let output = stringify(data);
 
-					expect(output).toMatchSnapshot();
-					expect(output).toMatchFile(join(__ROOT_TEST_MDCONF, '__file_snapshots__', 'cases', testCase.filename));
+					t.assert.snapshot(output);
+					t.assert['toMatchFile'](output, join(__ROOT_TEST_MDCONF, '__file_snapshots__', 'cases', testCase.filename));
 
-					let data3 = parse(mdconf.stringify(data));
+					let data3 = parse(stringify(data));
 
 					let data2 = RawObject.removeRawData(data);
 
-					expect(data2).toStrictEqual(testCase.json);
-					expect(data2).toStrictEqual(RawObject.removeRawData(data3));
+					t.assert.deepStrictEqual(data2, testCase.json);
+					t.assert.deepStrictEqual(data2, RawObject.removeRawData(data3));
 
-					expect(data2).toMatchSnapshot();
-					expect(data3).toMatchSnapshot();
+					t.assert.snapshot(data2);
+					t.assert.snapshot(data3);
 
 				});
 			});

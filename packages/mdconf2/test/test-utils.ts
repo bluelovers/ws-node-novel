@@ -1,6 +1,6 @@
 import fs from 'fs-extra';
 import path from 'path';
-import FastGlob from '@bluelovers/fast-glob';
+import FastGlob from 'fast-glob';
 import { __ROOT_TEST_MDCONF } from '../../../__root_ws';
 
 const TEST_CASES_DIRECTORY = path.join(__ROOT_TEST_MDCONF, 'cases');
@@ -9,7 +9,7 @@ const TEST_CASES_DIRECTORY = path.join(__ROOT_TEST_MDCONF, 'cases');
 
 export function getTestCasesSync()
 {
-	const directories = FastGlob.sync<string>([
+	const directories = FastGlob.globSync([
 		'**/*.md',
 	], {
 		cwd: TEST_CASES_DIRECTORY,
