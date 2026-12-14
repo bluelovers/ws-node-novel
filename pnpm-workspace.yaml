@@ -1,11 +1,36 @@
 packages:
   # all packages in subdirs of packages/ and components/
-  - packages/*
+  - 'packages/*'
   # exclude packages that are inside test/ directories
   - '!**/test/**'
-  - packages/@node-novel/*
+  - 'packages/@node-novel/*'
+
+# publicHoistPattern:
+#   - "ts-type"
+#   - "@bluelovers/tsconfig"
+#   - "@bluelovers/jest-config"
+#   - "@types/node"
+#   - "@types/jest"
+#   - "jest"
+#   - "ts-jest"
+#   - "ts-node"
+#   - "tsx"
+#   - "tslib"
+
+linkWorkspacePackages: true
+saveWorkspaceProtocol: false
+#  設定決定了 當依賴版本重疊時，pnpm 該優先用「本地程式碼」還是「線上版本」。
+preferWorkspacePackages: true
+
+# ignoreWorkspaceRootCheck: true
+
+# onlyBuiltDependencies: []
+# ignoredBuiltDependencies: []
+
+minimumReleaseAge: 0
+
+# minimumReleaseAgeExclude:
+#   - ts-type
+
 allowBuilds:
-  "@parcel/watcher": true
-publicHoistPattern:
-  - "@lazy-cjk/*"
-  - "@node-novel/*"
+  '@parcel/watcher': true

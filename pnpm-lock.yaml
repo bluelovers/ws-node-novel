@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@lazy-assert/node-snapshot-serializers':
+        specifier: ^1.0.8
+        version: 1.0.8(ts-toolbelt@9.6.0)
       fast-glob:
         specifier: ^3.3.3
         version: 3.3.3
@@ -29,6 +32,9 @@ importers:
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
+      upath2:
+        specifier: ^3.1.29
+        version: 3.1.29(ts-toolbelt@9.6.0)
     devDependencies:
       '@bluelovers/tsconfig':
         specifier: ^2.0.3
@@ -802,6 +808,9 @@ packages:
 
   '@lazy-assert/jest-util@1.0.12':
     resolution: {integrity: sha512-lfY5NUuEjsanKgJHQl7ZbEHMkjYtO4rTty7IhzkowinN2Bjo3OXjrUfm20k4BRYOPNomGJJRaBF00eSUHcOKow==}
+
+  '@lazy-assert/node-snapshot-serializers@1.0.8':
+    resolution: {integrity: sha512-fnVVaBIN3bxG5TH9Evst5aehxWFmgLc0nC8ZN/X6cQpYKXHuabOdWGvMBl4YhVyNFEXKosssHEpaFoqnFoU1iw==}
 
   '@lazy-cjk/fullhalf-char-code@1.0.7':
     resolution: {integrity: sha512-Kl2HSik7q5TCqWQi+bBvW/XpI2CScOqm55Ok22j4QBACBlbTU/eHPBgZ1Zp0XuQAc+SyGNsC2TXfKK45bn4MaA==}
@@ -3430,6 +3439,13 @@ snapshots:
     dependencies:
       '@lazy-assert/jest-global-types-extra': 1.0.12(ts-toolbelt@9.6.0)
       jest-matcher-utils: 30.5.2
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  '@lazy-assert/node-snapshot-serializers@1.0.8(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@types/node': 26.6.12
+      ts-type: 3.0.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
