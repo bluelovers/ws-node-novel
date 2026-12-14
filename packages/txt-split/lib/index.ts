@@ -10,7 +10,7 @@
  * @created 2018/11/11
  */
 
-import fsIconv, { trimFilename } from 'fs-iconv';
+import { trimFilename, loadFile, loadFileSync } from 'fs-iconv';
 import { zhRegExp } from 'regexp-cjk';
 import path from 'upath2';
 import {
@@ -253,7 +253,7 @@ export async function readFile<O extends IOptions>(inputFile: IPathLike, options
 {
 	let cache = makeOptions(inputFile, options);
 
-	let txt: string = await fsIconv.readFile(cache.file)
+	let txt: string = await loadFile(cache.file)
 		.then(function (data)
 		{
 			return _handleReadFile(data, cache.file, cache);
@@ -302,7 +302,7 @@ export function readFileSync<O extends IOptions>(inputFile: IPathLike, options: 
 	let txt: IContext;
 
 	{
-		let data = fsIconv.readFileSync(cache.file);
+		let data = loadFileSync(cache.file);
 
 		txt = _handleReadFile(data, cache.file)
 
