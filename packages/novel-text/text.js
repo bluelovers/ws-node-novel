@@ -1,6 +1,20 @@
 "use strict";
 /**
- * Created by user on 2017/12/5/005.
+ * 小說文字處理模組
+ * Novel Text Processing Module
+ *
+ * 此模組提供小說文字的格式化、清理和轉換功能。
+ * This module provides formatting, cleaning, and conversion functions for novel text.
+ *
+ * 主要功能 / Main Features:
+ * - 英文文字填充 / English text padding
+ * - 詞語替換規則處理 / Word replacement rule processing
+ * - 換行符和空白處理 / Line break and whitespace handling
+ * - 段落排版調整 / Paragraph layout adjustment
+ *
+ * @module novel-text/text
+ * @author user
+ * @created 2017/12/5
  */
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.enspace = exports.SP_KEY = exports.SP_REGEXP = void 0;

@@ -23,13 +23,30 @@ Object.defineProperty(exports, "envBool", { enumerable: true, get: function () {
 const hex_lib_1 = require("hex-lib");
 const chai_1 = require("chai");
 const util_1 = require("./lib/util");
+/**
+ * node-novel-info 模組
+ * node-novel-info module
+ */
 tslib_1.__exportStar(require("./lib/util"), exports);
 tslib_1.__exportStar(require("./lib/types"), exports);
 tslib_1.__exportStar(require("./version"), exports);
+/**
+ * 預設解析選項
+ * Default parse options
+ */
 exports.defaultOptionsParse = {
     removeRawData: true,
     disableKeyToLowerCase: true,
 };
+/**
+ * 將資料轉換為 mdconf 字串
+ * Convert data to mdconf string
+ *
+ * @param {any} data - 輸入資料 / Input data
+ * @param {any} [d2] - 第二個參數 / Second parameter
+ * @param {...any[]} argv - 其他參數 / Other parameters
+ * @returns {string} mdconf 字串 / mdconf string
+ */
 function stringify(data, d2, ...argv) {
     data = _handleDataForStringify(data, d2, ...argv);
     return (0, mdconf2_1.stringify)(data) + crlf_normalize_1.LF.repeat(2);
@@ -75,6 +92,16 @@ function parse(data, options = {}) {
     // @ts-ignore
     return ret;
 }
+/**
+ * 處理資料
+ * Handle data
+ *
+ * @template T - 回傳型別 / Return type
+ * @param {any} data - 輸入資料 / Input data
+ * @param {any} [d2] - 第二個參數 / Second parameter
+ * @param {...any[]} argv - 其他參數 / Other parameters
+ * @returns {T} 處理後的資料 / Processed data
+ */
 function _handleData(data, d2, ...argv) {
     // @ts-ignore
     data = json_1.default.toNovelInfo(data, d2 || {}, {
@@ -88,6 +115,16 @@ function _handleData(data, d2, ...argv) {
     // @ts-ignore
     return data;
 }
+/**
+ * 處理資料以供轉換為字串
+ * Handle data for string conversion
+ *
+ * @template T - 回傳型別 / Return type
+ * @param {any} data - 輸入資料 / Input data
+ * @param {any} [d2] - 第二個參數 / Second parameter
+ * @param {...any[]} argv - 其他參數 / Other parameters
+ * @returns {T} 處理後的資料 / Processed data
+ */
 function _handleDataForStringify(data, d2, ...argv) {
     var _a;
     data = _handleData(data, d2, ...argv);
@@ -101,6 +138,14 @@ function _handleDataForStringify(data, d2, ...argv) {
     // @ts-ignore
     return data;
 }
+/**
+ * mdconf 解析函數別名
+ * mdconf parse function alias
+ */
 exports.mdconf_parse = parse;
+/**
+ * node-novel-info 模組預設匯出
+ * node-novel-info module default export
+ */
 exports.default = exports;
 //# sourceMappingURL=index.js.map

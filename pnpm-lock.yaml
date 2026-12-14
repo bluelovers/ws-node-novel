@@ -135,6 +135,9 @@ importers:
       fs-extra:
         specifier: ^11.4.1
         version: 11.4.1
+      fs-iconv:
+        specifier: ^3.1.27
+        version: 3.1.27(@types/bluebird@3.5.42)(@types/node@26.6.12)(debug@4.4.3(supports-color@8.1.1))(ts-toolbelt@9.6.0)
       node-novel-globby:
         specifier: ^2.0.26
         version: 2.0.26(ts-toolbelt@9.6.0)
@@ -289,8 +292,8 @@ importers:
         specifier: ^4.0.3
         version: 4.0.3
       node-novel-info:
-        specifier: ^3.0.18
-        version: 3.0.18(ts-toolbelt@9.6.0)
+        specifier: ^4.0.1
+        version: link:../node-novel-info
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -2261,9 +2264,6 @@ packages:
     engines: {node: '>= 8.16.2'}
     hasBin: true
 
-  mdconf2@2.0.19:
-    resolution: {integrity: sha512-531bxaUWcY3BxmDj5LFaKdP9LzMaeyrvqqS9OxFMSUow6caQlmr5Mf4dWTR0dgsF6QwULJFa64UXaRr85bAKZw==}
-
   mdurl@2.1.0:
     resolution: {integrity: sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==}
 
@@ -2325,9 +2325,6 @@ packages:
 
   node-novel-globby@2.0.26:
     resolution: {integrity: sha512-LCa9XuTUItNY9D9CDTB5oxgzHRqCvGsO9zrXHCcsE4dv3Mla7yFGPLiS5nV02Zdhqb/hxRY3lKRfCDLxuhbdPw==}
-
-  node-novel-info@3.0.18:
-    resolution: {integrity: sha512-BKgUfw8sA204kixHckLXObFiVug8kLcBJujaAEBhlhOLoQkX8DT9WP0W0JqqmY4PUris1R421jG6+DRCmzGTVg==}
 
   node-releases@2.0.27:
     resolution: {integrity: sha512-nmh3lCkYZ3grZvqcCH+fjmQ7X+H0OeZgP40OierEaAptX4XofMh5kwNbWh7lBduUzCcV/8kZ+NDLCwm2iorIlA==}
@@ -5396,17 +5393,6 @@ snapshots:
 
   marked@0.8.2: {}
 
-  mdconf2@2.0.19(ts-toolbelt@9.6.0):
-    dependencies:
-      crlf-normalize: 1.0.26(ts-toolbelt@9.6.0)
-      deepmerge-plus: 3.0.2
-      is-plain-object: 5.1.0
-      marked: 0.8.2
-      moment: 2.31.0
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - ts-toolbelt
-
   mdurl@2.1.0: {}
 
   merge-stream@2.0.0: {}
@@ -5463,25 +5449,6 @@ snapshots:
       globby: 11.1.0
       tslib: 2.9.1
       upath2: 3.1.29(ts-toolbelt@9.6.0)
-    transitivePeerDependencies:
-      - ts-toolbelt
-
-  node-novel-info@3.0.18(ts-toolbelt@9.6.0):
-    dependencies:
-      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
-      chai: 4.5.0
-      crlf-normalize: 1.0.26(ts-toolbelt@9.6.0)
-      deepmerge-plus: 3.0.2
-      env-bool: 2.0.3
-      hex-lib: 1.0.2
-      is-plain-object: 5.1.0
-      jsdom-url: 3.0.1
-      lodash: 4.18.1
-      lodash-decorators: 6.0.1(lodash@4.18.1)
-      mdconf2: 2.0.19(ts-toolbelt@9.6.0)
-      moment: 2.31.0
-      sort-object-keys2: 3.0.10
-      tslib: 2.9.1
     transitivePeerDependencies:
       - ts-toolbelt
 

@@ -9,6 +9,10 @@ const util_1 = tslib_1.__importStar(require("./lib/util"));
 Object.defineProperty(exports, "createMoment", { enumerable: true, get: function () { return util_1.createMoment; } });
 const array_hyper_unique_1 = require("array-hyper-unique");
 const sort_object_keys2_1 = tslib_1.__importDefault(require("sort-object-keys2"));
+/**
+ * 已開啟的快取映射
+ * Opened cache map
+ */
 const openedMap = new WeakMap();
 const defaultOptions = Object.freeze({
     history_max: 14,
@@ -217,6 +221,8 @@ class NovelStatCache {
     }
     /**
      * @deprecated
+     * @param {boolean | number | EnumBeforeSave} [bool] - 清理物件多餘資料 / Clean up excess object data
+     * @returns {this} 本身 / This instance
      */
     _beforeSave(bool) {
         let timestamp = this.timestamp;
@@ -291,6 +297,7 @@ class NovelStatCache {
             if (!Object.keys(today).length) {
                 delete this.data.history[timestamp];
             }
+            // @ts-ignore
             else if (bool > 1 || bool == EnumBeforeSave.OPTIMIZE_AND_UPDATE) {
                 _list.forEach(function (data) {
                     let _a = [

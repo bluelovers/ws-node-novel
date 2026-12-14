@@ -9,6 +9,14 @@ exports.fixContent = fixContent;
 const tslib_1 = require("tslib");
 const gray_matter_1 = tslib_1.__importDefault(require("gray-matter"));
 const node_novel_info_1 = require("node-novel-info");
+/**
+ * 解析 markdown 檔案
+ * Parse markdown file
+ *
+ * @param {I} inputContent - 輸入內容 / Input content
+ * @param {IOptions<I, OUT, PO, GO>} [options] - 選項 / Options
+ * @returns {object} 解析結果 / Parse result
+ */
 function parse(inputContent, options) {
     let { matterOptions, parseOptions, parser = node_novel_info_1.mdconf_parse } = (options || {});
     let _stringify = options.stringify || node_novel_info_1.stringify;
@@ -60,8 +68,13 @@ function parse(inputContent, options) {
     };
 }
 /**
- * 用來將取得的物件轉換回 md
+ * 將物件轉換回 markdown
+ * Convert object back to markdown
  * 當 content, mdconf 同時存在時 content > mdconf
+ *
+ * @param {IStringifyData<T1, T2>} inputData - 輸入資料 / Input data
+ * @param {object} [options] - 選項 / Options
+ * @returns {string} markdown 字串 / Markdown string
  */
 function stringify(inputData, options) {
     let { matterOptions, stringify = node_novel_info_1.stringify } = (options || {});
@@ -78,7 +91,11 @@ function stringify(inputData, options) {
     matterOptions);
 }
 /**
- * 將 inputContent 轉為 string
+ * 將輸入內容轉為 string
+ * Convert input content to string
+ *
+ * @param {I} inputContent - 輸入內容 / Input content
+ * @returns {string} 處理後的字串 / Processed string
  */
 function fixContent(inputContent) {
     if (inputContent != null) {

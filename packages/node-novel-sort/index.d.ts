@@ -2,9 +2,21 @@
  * Created by user on 2018/2/12/012.
  */
 import naturalCompare from '@bluelovers/string-natural-compare';
+/**
+ * node-novel-sort 模組
+ * node-novel-sort module
+ */
 export * from './lib/core';
 export * from './lib/types';
 export * from './lib/util';
 export { naturalCompare };
-export declare const defaultSortCallback: import("./lib/types").IFnSortCallback;
+/**
+ * 預設排序回呼函數
+ * Default sort callback function
+ */
+export declare const defaultSortCallback: import(".").IFnSortCallback;
+/**
+ * 預設匯出
+ * Default export
+ */
 export default defaultSortCallback;

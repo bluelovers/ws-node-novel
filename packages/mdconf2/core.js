@@ -5,6 +5,12 @@ exports.parse = parse;
 exports.stringify = stringify;
 /**
  * Module dependencies.
+ *
+ * Markdown 配置解析核心模組
+ * Markdown Configuration Parsing Core Module
+ *
+ * 提供將 Markdown 文件解析為結構化物件，以及將物件轉換回 Markdown 的功能。
+ * Provides functionality to parse Markdown files into structured objects and convert objects back to Markdown.
  */
 const marked_1 = require("marked");
 const crlf_normalize_1 = require("crlf-normalize");
@@ -12,6 +18,10 @@ const moment_1 = require("moment");
 const is_plain_object_1 = require("is-plain-object");
 const RawObject_1 = require("./lib/RawObject");
 const core_1 = require("./lib/core");
+/**
+ * 預設解析選項
+ * Default parse options
+ */
 exports.defaultOptionsParse = {
     crlf: crlf_normalize_1.LF,
     allowBlockquote: true,
@@ -184,6 +194,19 @@ function parse(str, options = {}) {
     }
     return conf;
 }
+/**
+ * 將物件轉換為 Markdown 字串
+ * Convert Object to Markdown String
+ *
+ * 將 JavaScript 物件轉換回 Markdown 格式的字串。
+ * Converts a JavaScript object back to a Markdown-formatted string.
+ *
+ * @param {unknown | IRawObjectPlus} dataInput - 要轉換的資料 / Data to convert
+ * @param {number} [level=1] - 標題層級 / Heading level
+ * @param {string[]} [skip=[]] - 要跳過的鍵值 / Keys to skip
+ * @param {string} [k] - 當前鍵值 / Current key
+ * @returns {string} Markdown 格式字串 / Markdown-formatted string
+ */
 function stringify(dataInput, level = 1, skip = [], k) {
     let rs1 = [];
     let rs2 = [];

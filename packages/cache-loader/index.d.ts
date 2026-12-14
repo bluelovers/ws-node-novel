@@ -1,7 +1,6 @@
 /**
  * Created by user on 2019/1/6/006.
  */
-/// <reference types="node" />
 import { createMoment } from './lib/util';
 import { IMdconfMeta } from 'node-novel-info';
 import { EnumNovelStatus } from 'node-novel-info/lib/const';
@@ -262,8 +261,10 @@ export declare class NovelStatCache {
     mdconf_set(pathMain: string, novelID: string, meta: IMdconfMeta): this;
     /**
      * @deprecated
+     * @param {boolean | number | EnumBeforeSave} [bool] - 清理物件多餘資料 / Clean up excess object data
+     * @returns {this} 本身 / This instance
      */
-    _beforeSave(bool?: boolean | number): this;
+    _beforeSave(bool?: boolean | number | EnumBeforeSave): this;
     /**
      * 將資料儲存至 file
      *

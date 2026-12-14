@@ -4,11 +4,38 @@
  */
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.reTxtImgTag = exports.reHtmlTagClose = exports.reHtmlTagOpen = exports.reHtmlRubyRp = exports.reHtmlRubyRt = exports.reTxtHtmlTag = exports.allowedHtmlTagList = exports.EnumHtmlTag = void 0;
+/**
+ * HTML 標籤枚舉
+ *
+ * 定義標籤的開啟和關閉符號模式。
+ */
 var EnumHtmlTag;
 (function (EnumHtmlTag) {
+    /**
+     * 開啟標籤符號模式
+     *
+     * 支援 &lt;, Unicode, 和全形符號
+     */
     EnumHtmlTag["OPEN"] = "&lt;|\\u003C|\uFF1C";
+    /**
+     * 關閉標籤符號模式
+     *
+     * 支援 &gt;, Unicode, 和全形符號
+     */
     EnumHtmlTag["CLOSE"] = "&gt;|\\u003E|\uFF1E";
 })(EnumHtmlTag || (exports.EnumHtmlTag = EnumHtmlTag = {}));
+/**
+ * 允許的 HTML 標籤列表
+ *
+ * 凍結的標籤名稱陣列，用於驗證和迭代。
+ *
+ * s:    刪除線 / Strikethrough
+ * ruby: Ruby 註釋 / Ruby annotation
+ * i:    斜體 / Italic
+ * b:    粗體 / Bold
+ * sup:  上標 / Superscript
+ * sub:  下標 / Subscript
+ */
 exports.allowedHtmlTagList = Object.freeze([
     "s",
     "ruby",
@@ -17,10 +44,43 @@ exports.allowedHtmlTagList = Object.freeze([
     "sup",
     "sub"
 ]);
+/**
+ * 文字 HTML 標籤匹配正則
+ *
+ * 匹配文字中的 HTML 標籤，支援全形和半形字元。
+ */
 exports.reTxtHtmlTag = /(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])([sｓ]|[rｒ][uｕ][bｂ][yｙ]|[iｉ]|[bｂ]|[sｓ][uｕ][pｐ]|[sｓ][uｕ][bｂ])((?:\s+[\w \t＝═=ａ-ｚ０-９]*?)?)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])([^\n]*?)(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])(?:(?:[\/／])\1)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])/giu;
+/**
+ * HTML Ruby Rt 標籤匹配正則
+ *
+ * 匹配 ruby 標籤內的 rt 標籤。
+ */
 exports.reHtmlRubyRt = /(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])([rｒ][tｔ])((?:\s+[\w \t＝═=ａ-ｚ０-９]*?)?)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])([^\n]*?)(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])(?:(?:[\/／])\1)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])/giu;
+/**
+ * HTML Ruby Rp 標籤匹配正則
+ *
+ * 匹配 ruby 標籤內的 rp 標籤。
+ */
 exports.reHtmlRubyRp = /(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])([rｒ][pｐ])((?:\s+[\w \t＝═=ａ-ｚ０-９]*?)?)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])([^\n]*?)(?:[&＆][lｌ][tｔ][;；]|\u003C|[<＜])(?:(?:[\/／])\1)(?:[&＆][gｇ][tｔ][;；]|\u003E|[>＞])/giu;
+/**
+ * HTML 開啟標籤匹配正則
+ *
+ * 匹配所有形式的開啟標籤符號。
+ */
 exports.reHtmlTagOpen = /[&＆][lｌ][tｔ][;；]|\u003C|[<＜]/giu;
+/**
+ * HTML 關閉標籤匹配正則
+ *
+ * 匹配所有形式的關閉標籤符號。
+ */
 exports.reHtmlTagClose = /[&＆][gｇ][tｔ][;；]|\u003E|[>＞]/giu;
+/**
+ * 文字圖片標籤匹配正則
+ *
+ * 匹配各種格式的圖片標記，包括中日文和英文。
+ *
+ * 支援格式:
+ * - (插圖id), (挿絵id), (図片id)
+ */
 exports.reTxtImgTag = /[(（](?:[挿插揷](?:[図图圖]|[划劃画畫]|[絵繪绘])|[図图圖](?:片|[像象])|[划劃画畫][像象]|[iｉ][mｍ][gｇ]|[iｉ][mｍ][aａ][gｇ][eｅ]|[pｐ][hｈ][oｏ][tｔ][oｏ]|[iｉ][lｌ][lｌ][uｕ][sｓ])([a-z0-9ａ-ｚ０-９_―—─－一⸺̲̱ˍ﹘\-]+)[)）]/giu;
 //# sourceMappingURL=tags.js.map

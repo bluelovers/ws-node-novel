@@ -64,11 +64,8 @@
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
+    "node-novel-info": "^4.0.1",
     "tslib": "^2.9.1"
-  },
-  "peerDependencies": {
-    "gray-matter": "^4.0.3",
-    "node-novel-info": "^3.0.18"
   },
   "publishConfig": {
     "access": "public"

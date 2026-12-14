@@ -17,5 +17,9 @@ var RawObject_1 = require("./lib/RawObject");
 Object.defineProperty(exports, "RawObject", { enumerable: true, get: function () { return RawObject_1.RawObject; } });
 Object.defineProperty(exports, "SYMBOL_RAW_DATA", { enumerable: true, get: function () { return RawObject_1.SYMBOL_RAW_DATA; } });
 Object.defineProperty(exports, "SYMBOL_RAW_VALUE", { enumerable: true, get: function () { return RawObject_1.SYMBOL_RAW_VALUE; } });
+/**
+ * mdconf2 模組
+ * mdconf2 module
+ */
 exports.default = exports;
 //# sourceMappingURL=index.js.map
