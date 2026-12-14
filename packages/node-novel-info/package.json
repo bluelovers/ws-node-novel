@@ -1,6 +1,6 @@
 {
   "name": "node-novel-info",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "mdconf module for node-novel",
   "keywords": [
     "config",
@@ -71,7 +71,7 @@
     "jsdom-url": "^3.0.1",
     "lodash": "^4.18.1",
     "lodash-decorators": "^6.0.1",
-    "mdconf2": "^3.0.0",
+    "mdconf2": "^3.0.1",
     "moment": "^2.31.0",
     "sort-object-keys2": "^3.0.10",
     "tslib": "^2.9.1"

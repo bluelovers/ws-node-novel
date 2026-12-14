@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/sort",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "sort callback for @node-novel",
   "keywords": [
     "@node-novel",
@@ -49,7 +49,7 @@
     "tslib": "^2.9.1"
   },
   "devDependencies": {
-    "@node-novel/normalize": "^3.0.0"
+    "@node-novel/normalize": "^3.0.1"
   },
   "publishConfig": {
     "access": "public"

@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.1](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@4.0.0...node-novel-info@4.0.1) (2026-12-14)
+
+
+
+### ♻️　Chores
+
+* sync version ([d149d0d](https://github.com/bluelovers/ws-node-novel/commit/d149d0d5531f2ed1c82864507f32a2670a62d595))
+* **deps:** 優化套件依賴管理與調整依賴配置 ([8e965bc](https://github.com/bluelovers/ws-node-novel/commit/8e965bcd62b63c223e0f710745075a36063ccc17))
+
+
 # [4.0.0](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@3.0.18...node-novel-info@4.0.0) (2026-12-14)
 
 

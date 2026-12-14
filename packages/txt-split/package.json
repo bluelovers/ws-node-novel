@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/txt-split",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "split from [node-novel/test/txt-split](https://github.com/bluelovers/node-novel/tree/master/test/txt-split)",
   "keywords": [
     "@node-novel",
@@ -55,7 +55,7 @@
   },
   "dependencies": {
     "@lazy-cjk/zh2num": "^1.0.5",
-    "@node-novel/layout": "^3.0.0",
+    "@node-novel/layout": "^3.0.1",
     "bluebird": "^3.7.2",
     "cjk-conv": "^2.0.3",
     "crlf-normalize": "^1.0.26",
