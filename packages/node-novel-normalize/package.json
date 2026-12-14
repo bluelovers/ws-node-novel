@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/normalize",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "normalize file name for sort",
   "keywords": [
     "@node-novel",

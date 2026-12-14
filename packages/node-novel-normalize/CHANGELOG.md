@@ -3,6 +3,54 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/normalize@1.0.33...@node-novel/normalize@3.0.0) (2026-12-14)
+
+
+### BREAKING CHANGES
+
+* tsdx
+
+
+
+### 📦　Code Refactoring
+
+* tsdx ([789d111](https://github.com/bluelovers/ws-node-novel/commit/789d11111dc7db3c86631ca145cf32eee821b231))
+* fix import ([1f0f913](https://github.com/bluelovers/ws-node-novel/commit/1f0f913bff8ab48ba067ea2feb074db45710207a))
+* **packages:** 優化多個套件的實作邏輯並完善類型定義文件 ([2b59c69](https://github.com/bluelovers/ws-node-novel/commit/2b59c69f4dc8c2f2a6c07cbce167dc92fade011b))
+
+
+### 📚　Documentation
+
+* 更新所有套件 README 文件並完善 API 文件 ([9fdf7b7](https://github.com/bluelovers/ws-node-novel/commit/9fdf7b742088d0b3d05563b023d2b0e41a4d9696))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+* **node-novel-normalize:** 新增預期輸出註解於測試範例 ([c154466](https://github.com/bluelovers/ws-node-novel/commit/c1544660deb5fa8c97fa1a113d187714b99efa2c))
+* **node-novel-normalize:** 新增雙語註解與 JSDoc 文件 ([977742d](https://github.com/bluelovers/ws-node-novel/commit/977742ddc83c527628c08ed8cf32ecea4250252d))
+
+
+### 🚨　Tests
+
+* **test:** 更新所有套件的測試以使用 Node.js 原生測試框架 ([375ac10](https://github.com/bluelovers/ws-node-novel/commit/375ac10ae8ee4621e97e6243b268267721002265))
+
+
+### 🛠　Build System
+
+* update build ([1455abd](https://github.com/bluelovers/ws-node-novel/commit/1455abdb103d040072152c1e11f9b853cd45c701))
+* **deps:** 新增 [@lazy-cjk](https://github.com/lazy-cjk) 系列依賴並優化 node-novel-normalize 配置 ([b7ee89d](https://github.com/bluelovers/ws-node-novel/commit/b7ee89deea6128fc5a6ab3b258dd986ce0278011))
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* 遷移至 pnpm 並新增 lerna 發布腳本 ([b1ec9e4](https://github.com/bluelovers/ws-node-novel/commit/b1ec9e4e3fb3b1018c200cac45d766e48f4a1484))
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
 ## [1.0.33](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/normalize@1.0.32...@node-novel/normalize@1.0.33) (2024-02-03)
 
 

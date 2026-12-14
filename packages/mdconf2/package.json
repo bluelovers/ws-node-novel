@@ -1,6 +1,6 @@
 {
   "name": "mdconf2",
-  "version": "2.0.19",
+  "version": "3.0.0",
   "description": "Markdown configuration parse => data / stringify => Markdown",
   "keywords": [
     "conf",
@@ -62,7 +62,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@node-novel/marked-raw-object": "^1.0.0",
+    "@node-novel/marked-raw-object": "^2.0.0",
     "crlf-normalize": "^1.0.26",
     "deepmerge-plus": "^4.0.1",
     "is-plain-object": "^5.1.0",

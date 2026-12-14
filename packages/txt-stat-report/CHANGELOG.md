@@ -3,6 +3,39 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-stat-report@1.0.19...@node-novel/txt-stat-report@2.0.0) (2026-12-14)
+
+
+
+### 📚　Documentation
+
+* 新增雙語 JSDoc 註解至所有套件 ([129294b](https://github.com/bluelovers/ws-node-novel/commit/129294b7fad28fbe2259ace35d885c6094ad7e02))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+* rewrite README files with complete documentation ([1a32d18](https://github.com/bluelovers/ws-node-novel/commit/1a32d18ecd667bafb25b5545719b44609d13bbc1))
+
+
+### 🚨　Tests
+
+* **test:** 更新所有套件的測試以使用 Node.js 原生測試框架 ([375ac10](https://github.com/bluelovers/ws-node-novel/commit/375ac10ae8ee4621e97e6243b268267721002265))
+
+
+### 🛠　Build System
+
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([b3c0c30](https://github.com/bluelovers/ws-node-novel/commit/b3c0c301a7a8e08d830112133b224eccf20ed353))
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
 ## [1.0.19](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-stat-report@1.0.18...@node-novel/txt-stat-report@1.0.19) (2024-02-03)
 
 

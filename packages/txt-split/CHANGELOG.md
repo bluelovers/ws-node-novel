@@ -3,6 +3,49 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-split@1.1.26...@node-novel/txt-split@2.0.0) (2026-12-14)
+
+
+### BREAKING CHANGES
+
+* **txt-split:** 改用 Node.js 原生測試框架並優化測試路徑管理
+
+
+
+### 📦　Code Refactoring
+
+* **packages:** 優化多個套件的實作邏輯並完善類型定義文件 ([2b59c69](https://github.com/bluelovers/ws-node-novel/commit/2b59c69f4dc8c2f2a6c07cbce167dc92fade011b))
+* **txt-split:** 優化 &#x60;fs-iconv&#x60; 模組的使用方式 ([ff6df54](https://github.com/bluelovers/ws-node-novel/commit/ff6df547f7ce141270b6463d84b3666952a1e536))
+
+
+### 📚　Documentation
+
+* 新增雙語 JSDoc 註解至所有套件 ([129294b](https://github.com/bluelovers/ws-node-novel/commit/129294b7fad28fbe2259ace35d885c6094ad7e02))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+* rewrite README files with complete documentation ([1a32d18](https://github.com/bluelovers/ws-node-novel/commit/1a32d18ecd667bafb25b5545719b44609d13bbc1))
+
+
+### 🚨　Tests
+
+* **txt-split:** 改用 Node.js 原生測試框架並優化測試路徑管理 ([0e7b2e7](https://github.com/bluelovers/ws-node-novel/commit/0e7b2e794600ee4878f9baa7157f264ee32ddb73))
+
+
+### 🛠　Build System
+
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
 ## [1.1.26](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/txt-split@1.1.25...@node-novel/txt-split@1.1.26) (2024-02-03)
 
 

@@ -3,6 +3,54 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/git-diff-log@1.0.26...@node-novel/git-diff-log@3.0.0) (2026-12-14)
+
+
+### BREAKING CHANGES
+
+* tsdx
+* split
+
+
+
+### 📦　Code Refactoring
+
+* tsdx ([e996d0b](https://github.com/bluelovers/ws-node-novel/commit/e996d0b038819cc7697ec69a764ac497aa7ccdb6))
+* split ([935568c](https://github.com/bluelovers/ws-node-novel/commit/935568c874377b82569bbf98130cb6b8477463a4))
+* fix import ([1f0f913](https://github.com/bluelovers/ws-node-novel/commit/1f0f913bff8ab48ba067ea2feb074db45710207a))
+* **git-diff-log:** 重構陣列去重邏輯並優化 TypeScript 配置 ([299c400](https://github.com/bluelovers/ws-node-novel/commit/299c4004cf155b1cf4952507b67a2d50301cfa01))
+* **packages:** 優化多個套件的實作邏輯並完善類型定義文件 ([2b59c69](https://github.com/bluelovers/ws-node-novel/commit/2b59c69f4dc8c2f2a6c07cbce167dc92fade011b))
+
+
+### 📚　Documentation
+
+* 更新所有套件 README 文件並完善 API 文件 ([9fdf7b7](https://github.com/bluelovers/ws-node-novel/commit/9fdf7b742088d0b3d05563b023d2b0e41a4d9696))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+
+
+### 🛠　Build System
+
+* tsdx ([d2eefab](https://github.com/bluelovers/ws-node-novel/commit/d2eefab824946cf88886a8384023ca4e8ca306c4))
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* 遷移至 pnpm 並新增 lerna 發布腳本 ([b1ec9e4](https://github.com/bluelovers/ws-node-novel/commit/b1ec9e4e3fb3b1018c200cac45d766e48f4a1484))
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
+### 🔖　Miscellaneous
+
+* . ([03bfc85](https://github.com/bluelovers/ws-node-novel/commit/03bfc8588ab3b12dbbe1396209092303cc20a67e))
+
+
 ## [1.0.26](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/git-diff-log@1.0.25...@node-novel/git-diff-log@1.0.26) (2024-02-03)
 
 

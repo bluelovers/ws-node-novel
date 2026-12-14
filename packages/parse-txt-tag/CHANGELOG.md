@@ -3,6 +3,39 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/parse-txt-tag@1.0.25...@node-novel/parse-txt-tag@2.0.0) (2026-12-14)
+
+
+
+### 📚　Documentation
+
+* 新增雙語 JSDoc 註解至所有套件 ([129294b](https://github.com/bluelovers/ws-node-novel/commit/129294b7fad28fbe2259ace35d885c6094ad7e02))
+* 更新所有套件 README 文件並完善 API 文件 ([9fdf7b7](https://github.com/bluelovers/ws-node-novel/commit/9fdf7b742088d0b3d05563b023d2b0e41a4d9696))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+
+
+### 🚨　Tests
+
+* **test:** 更新所有套件的測試以使用 Node.js 原生測試框架 ([375ac10](https://github.com/bluelovers/ws-node-novel/commit/375ac10ae8ee4621e97e6243b268267721002265))
+
+
+### 🛠　Build System
+
+* **parse-txt-tag:** 將快取腳本執行工具從 ts-node 改為 tsx 並完善文件註解 ([6db055f](https://github.com/bluelovers/ws-node-novel/commit/6db055f9fde9bd5f182e89f692a0dae935a54770))
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
 ## [1.0.25](https://github.com/bluelovers/ws-node-novel/compare/@node-novel/parse-txt-tag@1.0.24...@node-novel/parse-txt-tag@1.0.25) (2024-02-03)
 
 

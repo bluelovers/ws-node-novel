@@ -3,6 +3,46 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.0.0](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@3.0.18...node-novel-info@4.0.0) (2026-12-14)
+
+
+
+### 📦　Code Refactoring
+
+* fix import ([b5d4833](https://github.com/bluelovers/ws-node-novel/commit/b5d4833dd9b4a2a2d9bb881a31bfe5939d5ad4c9))
+
+
+### 📚　Documentation
+
+* 新增雙語 JSDoc 註解至所有套件 ([129294b](https://github.com/bluelovers/ws-node-novel/commit/129294b7fad28fbe2259ace35d885c6094ad7e02))
+* 更新所有套件 README 文件並完善 API 文件 ([9fdf7b7](https://github.com/bluelovers/ws-node-novel/commit/9fdf7b742088d0b3d05563b023d2b0e41a4d9696))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+
+
+### 🚨　Tests
+
+* **node-novel-info:** 更新測試案例以使用 Node.js 原生測試框架並新增快照 ([280a938](https://github.com/bluelovers/ws-node-novel/commit/280a93891f1af609ad6ce7b89d86c238bd5f8cf5))
+
+
+### 🛠　Build System
+
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* sync version ([3666bf5](https://github.com/bluelovers/ws-node-novel/commit/3666bf5752a52de4315889d46020271ff3af8c83))
+* sync version ([f0eff1f](https://github.com/bluelovers/ws-node-novel/commit/f0eff1f76d6e52c666975e079c6cbcd3fc8e082d))
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **node-novel-info:** 實作自動化版本同步機制 ([de8ba0a](https://github.com/bluelovers/ws-node-novel/commit/de8ba0a6963eace14785750dad6627184911301c))
+
+
+### 📌　Dependencies
+
+* update deps ([b3c0c30](https://github.com/bluelovers/ws-node-novel/commit/b3c0c301a7a8e08d830112133b224eccf20ed353))
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
 ## [3.0.18](https://github.com/bluelovers/ws-node-novel/compare/node-novel-info@3.0.17...node-novel-info@3.0.18) (2024-02-03)
 
 

@@ -118,11 +118,11 @@ importers:
         specifier: ^1.0.4
         version: 1.0.4
       '@node-novel/normalize':
-        specifier: ^2.0.0
-        version: 2.0.0(ts-toolbelt@9.6.0)
+        specifier: ^3.0.0
+        version: link:../../node-novel-normalize
       '@node-novel/sort':
-        specifier: ^1.0.23
-        version: 1.0.23
+        specifier: ^2.0.0
+        version: link:../../node-novel-sort
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
@@ -142,8 +142,8 @@ importers:
         specifier: ^2.0.26
         version: 2.0.26(ts-toolbelt@9.6.0)
       node-novel-info:
-        specifier: ^3.0.18
-        version: 3.0.18(ts-toolbelt@9.6.0)
+        specifier: ^4.0.0
+        version: link:../../node-novel-info
       sort-object-keys2:
         specifier: ^3.0.10
         version: 3.0.10
@@ -160,8 +160,8 @@ importers:
         specifier: ^1.0.4
         version: 1.0.4
       '@node-novel/sort':
-        specifier: ^1.0.23
-        version: 1.0.23
+        specifier: ^2.0.0
+        version: link:../node-novel-sort
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
@@ -172,8 +172,8 @@ importers:
         specifier: ^2.31.0
         version: 2.31.0
       node-novel-info:
-        specifier: ^3.0.18
-        version: 3.0.18(ts-toolbelt@9.6.0)
+        specifier: ^4.0.0
+        version: link:../node-novel-info
       sort-object-keys2:
         specifier: ^3.0.10
         version: 3.0.10
@@ -301,8 +301,8 @@ importers:
   packages/mdconf2:
     dependencies:
       '@node-novel/marked-raw-object':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^2.0.0
+        version: link:../@node-novel/marked-raw-object
       crlf-normalize:
         specifier: ^1.0.26
         version: 1.0.26(ts-toolbelt@9.6.0)
@@ -329,7 +329,7 @@ importers:
   packages/node-novel-info:
     dependencies:
       '@node-novel/marked-raw-object':
-        specifier: ^1.0.0
+        specifier: ^2.0.0
         version: link:../@node-novel/marked-raw-object
       array-hyper-unique:
         specifier: ^2.1.10
@@ -362,8 +362,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1(lodash@4.18.1)
       mdconf2:
-        specifier: ^2.0.19
-        version: 2.0.19(ts-toolbelt@9.6.0)
+        specifier: ^3.0.0
+        version: link:../mdconf2
       moment:
         specifier: ^2.31.0
         version: 2.31.0
@@ -408,7 +408,7 @@ importers:
         version: 2.9.1
     devDependencies:
       '@node-novel/normalize':
-        specifier: ^2.0.0
+        specifier: ^3.0.0
         version: link:../node-novel-normalize
 
   packages/novel-text:
@@ -453,8 +453,8 @@ importers:
         specifier: ^1.0.5
         version: 1.0.5(ts-toolbelt@9.6.0)
       '@node-novel/layout':
-        specifier: ^2.0.24
-        version: 2.0.24(ts-toolbelt@9.6.0)
+        specifier: ^3.0.0
+        version: link:../layout
       bluebird:
         specifier: ^3.7.2
         version: 3.7.2
@@ -996,12 +996,6 @@ packages:
 
   '@lazy-spawn/strip-ansi@2.0.3':
     resolution: {integrity: sha512-/xf9XMTnvFijz3MIpNSS80Z5ZRzECwlTAA2CYkgjaDH6tHDIqv8v0qz9rJEwUUpGrWkBtyRRRLGvOz5jffRyZQ==}
-
-  '@node-novel/layout@2.0.24':
-    resolution: {integrity: sha512-mD9fRVD6b8OQ1G78ht1EnSZi36hZpUtbkIJfm2COJQi0aC5Y7/q+Yc5bapvXhCm+TJe/UM++ulyX5n7Bv7n5kQ==}
-
-  '@node-novel/marked-raw-object@1.0.0':
-    resolution: {integrity: sha512-lZ5AlvrKmFPg14kGcVjY7axFAhi0n3hQ65PsKH0IKWhQh8nET7cOirssbHd/jmEGHKGlHEArqfR+1AGdx+dYrA==}
 
   '@node-novel/normalize@1.0.33':
     resolution: {integrity: sha512-2AIkLAhemJCuAlPie21lSciIHlvZJuYjR1VB8t3abT4toqnZ2i/syNUtjd2tsv27nTa6d0PZDU7zbtxDoLQV6w==}
@@ -3818,19 +3812,6 @@ snapshots:
     dependencies:
       has-ansi: 4.0.1
       strip-ansi: 6.0.1
-
-  '@node-novel/layout@2.0.24(ts-toolbelt@9.6.0)':
-    dependencies:
-      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
-      blank-line: 2.0.14
-      crlf-normalize: 1.0.26(ts-toolbelt@9.6.0)
-      env-bool: 2.0.3
-      str-util: 3.0.5(ts-toolbelt@9.6.0)
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - ts-toolbelt
-
-  '@node-novel/marked-raw-object@1.0.0': {}
 
   '@node-novel/normalize@1.0.33(ts-toolbelt@9.6.0)':
     dependencies:

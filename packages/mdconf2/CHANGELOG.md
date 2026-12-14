@@ -3,6 +3,50 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/bluelovers/ws-node-novel/compare/mdconf2@2.0.19...mdconf2@3.0.0) (2026-12-14)
+
+
+
+### 📦　Code Refactoring
+
+* @node-novel/marked-raw-object ([a3b3d47](https://github.com/bluelovers/ws-node-novel/commit/a3b3d47242544f1f7ae11bdf4efdd4fbe4f1c9e5))
+* **packages:** 優化多個套件的實作邏輯並完善類型定義文件 ([2b59c69](https://github.com/bluelovers/ws-node-novel/commit/2b59c69f4dc8c2f2a6c07cbce167dc92fade011b))
+
+
+### 📚　Documentation
+
+* 新增雙語 JSDoc 註解至所有套件 ([129294b](https://github.com/bluelovers/ws-node-novel/commit/129294b7fad28fbe2259ace35d885c6094ad7e02))
+* 新增雙語 JSDoc 註解至所有套件 ([dd34caf](https://github.com/bluelovers/ws-node-novel/commit/dd34caf650cfab02a3a96e1e2d0662e330b4e047))
+
+
+### 🚨　Tests
+
+* __file_snapshots__ ([09459ea](https://github.com/bluelovers/ws-node-novel/commit/09459ea0bdae5e7875fe7d1671ee56a39725fa30))
+* move fixture ([fe6e8c3](https://github.com/bluelovers/ws-node-novel/commit/fe6e8c300e3198c49daf7906550057c0cbeb4a47))
+* **mdconf2:** 完成測試框架遷移並新增檔案快照比對功能 ([470dc24](https://github.com/bluelovers/ws-node-novel/commit/470dc24a41451ac77f43c544d88442cd84ba1341))
+
+
+### 🛠　Build System
+
+* **test:** 在所有套件中導入 &#x60;__root-core&#x60; 測試輔助檔案 ([8bc0fe0](https://github.com/bluelovers/ws-node-novel/commit/8bc0fe0a5f3d2e70a548a5fc5b1e54d5ebb50a69))
+
+
+### ♻️　Chores
+
+* **config:** 遷移至 pnpm 並統一開發環境配置 ([53ec44a](https://github.com/bluelovers/ws-node-novel/commit/53ec44a8492477277706e638274a212191afbc6c))
+* **deps:** 更新依賴並清理各套件的發布腳本 ([21131a4](https://github.com/bluelovers/ws-node-novel/commit/21131a4011a5495d9d4cb1ff1f079dc028b6fed2))
+
+
+### 📌　Dependencies
+
+* update deps ([f02892d](https://github.com/bluelovers/ws-node-novel/commit/f02892dceac621436bc6867a4f0da713a7697234))
+
+
+### 🔖　Miscellaneous
+
+* . ([1df887f](https://github.com/bluelovers/ws-node-novel/commit/1df887fd98579b6a0973adb0b5d451a9cc5cffb3))
+
+
 ## [2.0.19](https://github.com/bluelovers/ws-node-novel/compare/mdconf2@2.0.18...mdconf2@2.0.19) (2024-02-03)
 
 
