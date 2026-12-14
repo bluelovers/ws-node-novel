@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import create, { INovelStatCache, createFromJSON } from '../index';
 import path from 'upath2';
 
@@ -11,18 +13,18 @@ describe(`novelStatCache`, () =>
 		//file_git: path.join(__dirname, 'res', 'novel-stat.json'),
 	});
 
-	test(`filterNovel`, () =>
+	test(`filterNovel`, (t: test.TestContext) =>
 	{
 
 		let actual = novelStatCache.filterNovel();
 
-		expect(actual).toMatchSnapshot();
+		t.assert.snapshot(actual);
 
 	});
 
 })
 
-test(`createFromJSON`, () =>
+test(`createFromJSON`, (t: test.TestContext) =>
 {
 
 	/**
@@ -38,6 +40,6 @@ test(`createFromJSON`, () =>
 
 	const actual = createFromJSON(data);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });

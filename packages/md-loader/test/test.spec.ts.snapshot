@@ -1,0 +1,32 @@
+exports[`simple > k.stringify v2 1`] = `
+"# novel\\n\\n- title: 破滅の魔導王とゴーレムの蛮妃\\n- author: \\n- source: \\n- cover: \\n- publisher: \\n- date: \\n- status: \\n\\n## series\\n\\n- name: \\n\\n## preface\\n\\n\\n\`\`\`\\n\\n\`\`\`\\n\\n## tags\\n\\n- node-novel\\n\\n# contribute\\n\\n\\n# options\\n\\n## textlayout\\n\\n\\n# aaa\\n\\n- bbb: 777\\n\\n\\n"
+`;
+
+exports[`simple > k.stringify(k) 1`] = `
+"---\\ntitle: Home\\n---\\n# novel\\n\\n- title: 破滅の魔導王とゴーレムの蛮妃\\n"
+`;
+
+exports[`simple > parse 1`] = `
+{
+  "matter": {
+    "content": "# novel\\n\\n- title: 破滅の魔導王とゴーレムの蛮妃\\n",
+    "data": {
+      "title": "Home"
+    },
+    "isEmpty": false,
+    "excerpt": ""
+  },
+  "content": "# novel\\n\\n- title: 破滅の魔導王とゴーレムの蛮妃\\n",
+  "data": {
+    "title": "Home"
+  },
+  "mdconf": {
+    "novel": {
+      "title": "破滅の魔導王とゴーレムの蛮妃"
+    },
+    "options": {
+      "textlayout": {}
+    }
+  }
+}
+`;

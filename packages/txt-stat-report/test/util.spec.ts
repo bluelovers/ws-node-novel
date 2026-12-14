@@ -1,4 +1,5 @@
-
+/// <reference types="node" />
+import { test } from 'node:test';
 import { readFileSync } from 'fs';
 import { removePunctuation } from '../lib/util';
 import { join } from 'path';
@@ -8,21 +9,21 @@ const source = readFileSync(join(__dirname, 'res/punctuation.txt'))
 	.toString()
 ;
 
-test(`removePunctuation`, () =>
+test(`removePunctuation`, (t: test.TestContext) =>
 {
 	let actual = removePunctuation(source.replace(/\s+/g, ''));
 	let expected = '';
 
-	expect(actual).toStrictEqual(expected);
+	t.assert.deepStrictEqual(actual, expected);
 	//expect(actual).toBeInstanceOf(Date);
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });
 
-test(`txtReport`, () =>
+test(`txtReport`, (t: test.TestContext) =>
 {
 	let actual = txtReport(source);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });

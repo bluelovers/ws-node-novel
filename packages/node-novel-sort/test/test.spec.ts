@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { test } from 'node:test';
 import { normalize_val } from '@node-novel/normalize';
 import { _match } from '../lib/util';
 import { ITriggerData } from '../lib/types';
@@ -5,7 +7,7 @@ import { createSortCallback } from '../lib/core';
 import { inspect } from 'util';
 
 
-test(`createSortCallback`, () =>
+test(`createSortCallback`, (t: test.TestContext) =>
 {
 	let comp = createSortCallback({
 		dotNum: true,
@@ -33,6 +35,6 @@ test(`createSortCallback`, () =>
 
 	let actual = data.sort(comp);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });

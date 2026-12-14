@@ -1,8 +1,10 @@
+/// <reference types="node" />
+import { test } from 'node:test';
 import { join } from "path";
 import { readFile } from 'fs-extra';
 import { parse } from '..';
 
-test(`parse`, async () =>
+test(`parse`, async (t: test.TestContext) =>
 {
 	const rootDir = join(__dirname, '..');
 
@@ -41,6 +43,6 @@ test(`parse`, async () =>
 		})
 	;
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });

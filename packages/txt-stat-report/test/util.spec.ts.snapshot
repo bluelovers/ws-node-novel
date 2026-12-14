@@ -1,0 +1,17 @@
+exports[`removePunctuation 1`] = `
+""
+`;
+
+exports[`txtReport 1`] = `
+{
+  "buf_length": 343,
+  "js_length": 142,
+  "uni_length": 142,
+  "line_length": 3,
+  "no_blank_line_length": 2,
+  "hanzi_length": 0,
+  "ja_length": 1,
+  "punctuation_length": 139,
+  "space_length": 0
+}
+`;

@@ -1,0 +1,9 @@
+exports[`parse 1`] = `
+{
+  "context": "\\n<ruby>漢<rp>(</rp><rt>Kan</rt><rp>)</rp>字<rp>(</rp><rt>ji</rt><rp>)</rp></ruby>\\n\\n<ruby>漢<rt>Kan</rt>字<rt>ji</rt></ruby>\\n\\n<s>刪除綫</s>\\n<b>粗</b>\\n<i>斜</i>\\n\\n这段文本包含 <sup>上标</sup>\\n这段文本包含 <sub>下标</sub>\\n\\n---------------------\\n\\n以下是以全形來使用排版語法\\n\\n<ruby>漢<rp>（</rp><rt>Ｋａｎ</rt><rp>）</rp>字<rp>（</rp><rt>ｊｉ</rt><rp>）</rp></ruby>\\n\\n<ruby>漢<rt>Ｋａｎ</rt>字<rt>ｊｉ</rt></ruby>\\n\\n<s>刪除綫</s>\\n<b>粗</b>\\n<i>斜</i>\\n\\n这段文本包含　<sup>上标</sup>\\n这段文本包含　<sub>下标</sub>\\n\\n---------------------\\n\\n靜讀天下\\n\\n(圖片html001)\\n",
+  "cache": {},
+  "attach": {
+    "images": {}
+  }
+}
+`;

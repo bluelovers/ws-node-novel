@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test } from 'node:test';
 import { parse } from '../index';
 
 describe(`simple`, () =>
@@ -16,22 +18,22 @@ title: Home
 		},
 	});
 
-	test(`parse`, () =>
+	test(`parse`, (t: test.TestContext) =>
 	{
-		expect(k).toMatchSnapshot();
+		t.assert.snapshot(k);
 	});
 
-	test(`k.stringify(k)`, () =>
+	test(`k.stringify(k)`, (t: test.TestContext) =>
 	{
 
 		let actual = k.stringify(k);
 		let expected;
 
-		expect(actual).toMatchSnapshot();
+		t.assert.snapshot(actual);
 
 	});
 
-	test(`k.stringify v2`, () =>
+	test(`k.stringify v2`, (t: test.TestContext) =>
 	{
 
 		let actual = k.stringify({
@@ -49,7 +51,7 @@ title: Home
 		});;
 		let expected;
 
-		expect(actual).toMatchSnapshot();
+		t.assert.snapshot(actual);
 
 	});
 
