@@ -7,6 +7,14 @@ var normalizeNum = require('normalize-num');
 var novelFilename = require('@lazy-cjk/novel-filename');
 var zhSlugify = require('@lazy-cjk/zh-slugify');
 
+/**
+ * 去除字串中的數字前綴與特殊標記
+ * Strip numeric prefixes and special markers from string
+ *
+ * @param {string} str - 要處理的字串 / Input string to process
+ * @param {boolean} [isDir=false] - 是否為目錄路徑 / Whether the input is a directory path
+ * @returns {string} 處理後的字串 / Processed string
+ */
 function normalize_strip(str, isDir) {
   if (isDir) {
     if (/^p?\d{4,}[\s_](.+)(_\(\d+\))$/.exec(str)) {
@@ -24,6 +32,15 @@ function normalize_strip(str, isDir) {
   str = strUtilTrim.trim(str, '　');
   return str;
 }
+/**
+ * 將字串標準化為統一格式
+ * Normalize string to a standardized format
+ *
+ * @param {string} str - 要處理的字串 / Input string to process
+ * @param {number} [padNum=5] - 數字填充位數 / Number padding length
+ * @param {IOptions} [options={}] - 處理選項 / Processing options
+ * @returns {string} 標準化後的字串 / Normalized string
+ */
 function normalize_val(str, padNum = 5, options = {}) {
   padNum = padNum || options.padNum;
   str = novelFilename.filename(str);

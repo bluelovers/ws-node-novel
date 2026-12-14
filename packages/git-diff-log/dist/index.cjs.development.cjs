@@ -1,9 +1,10 @@
 'use strict';
 
+Object.defineProperty(exports, '__esModule', { value: true });
+
 var gitDiffFrom = require('git-diff-from');
 var upath2 = require('upath2');
-var tslib = require('tslib');
-var arrayHyperUniqueDecorator = require('@lazy-array/array-hyper-unique-decorator');
+var arrayHyperUnique = require('array-hyper-unique');
 
 class NovelDiffFromLogParser {
   constructor(data) {
@@ -16,44 +17,46 @@ class NovelDiffFromLogParser {
     }, {});
   }
   pathMains() {
-    return Object.keys(this.data.list);
+    return arrayHyperUnique.array_unique(Object.keys(this.data.list));
   }
   novelIDs() {
-    return NovelDiffFromLogParser.novelIDs(this.data.list);
+    return arrayHyperUnique.array_unique(NovelDiffFromLogParser.novelIDs(this.data.list));
   }
   files(filter) {
-    return NovelDiffFromLogParser.files(this.data.list, filter);
+    return arrayHyperUnique.array_unique(NovelDiffFromLogParser.files(this.data.list, filter));
   }
   static novelIDs(list) {
-    return Object.values(list).reduce((a, b) => {
+    return arrayHyperUnique.array_unique(Object.values(list).reduce((a, b) => {
       a.push(...Object.keys(b));
       return a;
-    }, []);
+    }, []));
   }
   static filterFiles(list, filter) {
     return list.filter(filter);
   }
   static files(list, filter) {
-    let ls = Object.values(list).reduce((ls, listTop) => {
+    let ls = arrayHyperUnique.array_unique(Object.values(list).reduce((ls, listTop) => {
       Object.values(listTop).forEach(ls2 => {
         ls2.forEach(v => ls.push(v));
       });
       return ls;
-    }, []);
+    }, []));
     if (filter) {
       return NovelDiffFromLogParser.filterFiles(ls, filter);
     }
     return ls;
   }
 }
-tslib.__decorate([arrayHyperUniqueDecorator.ArrayUniqueDecorator(), tslib.__metadata("design:type", Function), tslib.__metadata("design:paramtypes", []), tslib.__metadata("design:returntype", void 0)], NovelDiffFromLogParser.prototype, "pathMains", null);
-tslib.__decorate([arrayHyperUniqueDecorator.ArrayUniqueDecorator(), tslib.__metadata("design:type", Function), tslib.__metadata("design:paramtypes", []), tslib.__metadata("design:returntype", void 0)], NovelDiffFromLogParser.prototype, "novelIDs", null);
-tslib.__decorate([arrayHyperUniqueDecorator.ArrayUniqueDecorator(), tslib.__metadata("design:type", Function), tslib.__metadata("design:paramtypes", [Function]), tslib.__metadata("design:returntype", void 0)], NovelDiffFromLogParser.prototype, "files", null);
-tslib.__decorate([arrayHyperUniqueDecorator.ArrayUniqueDecorator(), tslib.__metadata("design:type", Function), tslib.__metadata("design:paramtypes", [Object]), tslib.__metadata("design:returntype", void 0)], NovelDiffFromLogParser, "novelIDs", null);
-tslib.__decorate([arrayHyperUniqueDecorator.ArrayUniqueDecorator(), tslib.__metadata("design:type", Function), tslib.__metadata("design:paramtypes", [Object, Function]), tslib.__metadata("design:returntype", void 0)], NovelDiffFromLogParser, "files", null);
 
 const baseHashDefault = 5;
 const targetTreeDefault = 'origin/master';
+/**
+ * 比對目標路徑下的 git 歷史變化
+ * 適用於任何符合 `主資料夾/副資料夾/子路徑` 這種結構的資料夾
+ *
+ * @param {ITSPickExtra<IOptions, 'novelRoot'>} options - 選項 / Options
+ * @returns {INovelDiffFromLog} 比對結果 / Comparison result
+ */
 function novelDiffFromLog(options) {
   let {
     targetTree = targetTreeDefault,
@@ -129,6 +132,7 @@ function novelDiffFromLog(options) {
   return ret;
 }
 
-// @ts-ignore
-module.exports = novelDiffFromLog;
+exports.NovelDiffFromLogParser = NovelDiffFromLogParser;
+exports.default = novelDiffFromLog;
+exports.novelDiffFromLog = novelDiffFromLog;
 //# sourceMappingURL=index.cjs.development.cjs.map

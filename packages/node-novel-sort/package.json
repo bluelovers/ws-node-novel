@@ -48,11 +48,11 @@
     "@bluelovers/string-natural-compare": "^2.0.17",
     "tslib": "^2.9.1"
   },
+  "devDependencies": {
+    "@node-novel/normalize": "^2.0.0"
+  },
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "ada18e0a08867d82601deb61bc3bb768b1d54f98",
-  "devDependencies": {
-    "@node-novel/normalize": "^2.0.0"
-  }
+  "gitHead": "ada18e0a08867d82601deb61bc3bb768b1d54f98"
 }

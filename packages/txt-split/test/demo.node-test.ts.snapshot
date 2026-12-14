@@ -1,9 +1,9 @@
-exports[`demo 1`] = `
+exports[`demo: 八男 1`] = `
 {
   "options": {
     "file": "<workspaces-root>/packages/txt-split/test/res/八男1-151.txt",
     "dirname": "<workspaces-root>/packages/txt-split/test/res",
-    "outDir": "<workspaces-root>/packages/txt-split/test/res/out/八男1-151",
+    "outDir": "<workspaces-root>/packages/txt-split/test/temp/res/out/八男1-151",
     "indexPadLength": 5,
     "_volume": {
       "r": [

@@ -70,8 +70,8 @@
     "moment": "^2.31.0",
     "tslib": "^2.9.1"
   },
-  "gitHead": "f655723796683dc127d290d13d4106f21279bdae",
   "devDependencies": {
     "@bluelovers/fast-glob": "^3.0.4"
-  }
+  },
+  "gitHead": "f655723796683dc127d290d13d4106f21279bdae"
 }

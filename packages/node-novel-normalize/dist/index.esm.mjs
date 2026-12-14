@@ -24,9 +24,9 @@ function normalize_val(c, p = 5, i = {}) {
   }).toString(), c = (c = (c = l(c, {
     all: !0,
     roman: i.checkRoman
-  })).replace(/\d+/g, (function(e) {
+  })).replace(/\d+/g, function(e) {
     return e.padStart(p, "0");
-  }))).replace(/^第+/, "").replace(/[―—－──\-―—─＝=―——─ー─]/g, "_").replace(/[\s　]/g, "_").replace(/[\(\)〔［【《（「『』」》）】〕］〔［〕］]/g, "_").replace(/[·‧・···•・·᛫•․‧∙⋅⸱⸳・ꞏ·‧・···•˙●‧﹒]/g, "_").replace(/[：：︰﹕：︓∶:]/gu, "_").replace(/[・:,]/g, "_").replace(/_+$/g, "").replace(/_+/g, "_"), 
+  })).replace(/^第+/, "").replace(/[―—－──\-―—─＝=―——─ー─]/g, "_").replace(/[\s　]/g, "_").replace(/[\(\)〔［【《（「『』」》）】〕］〔［〕］]/g, "_").replace(/[·‧・···•・·᛫•․‧∙⋅⸱⸳・ꞏ·‧・···•˙●‧﹒]/g, "_").replace(/[：：︰﹕：︓∶:]/gu, "_").replace(/[・:,]/g, "_").replace(/_+$/g, "").replace(/_+/g, "_"), 
   t(c, !0);
 }
 

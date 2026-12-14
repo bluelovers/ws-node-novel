@@ -24,8 +24,15 @@ export declare class NovelDiffFromLogParser {
 /**
  * 比對目標路徑下的 git 歷史變化
  * 適用於任何符合 `主資料夾/副資料夾/子路徑` 這種結構的資料夾
+ *
+ * @param {ITSPickExtra<IOptions, 'novelRoot'>} options - 選項 / Options
+ * @returns {INovelDiffFromLog} 比對結果 / Comparison result
  */
 export declare function novelDiffFromLog(options: ITSPickExtra<IOptions, "novelRoot">): INovelDiffFromLog;
+/**
+ * 檔案列表項目類型
+ * File list item type
+ */
 export type IListFileRow = IGitDiffFromRow & {
 	/**
 	 * 主資料夾 ID
@@ -38,6 +45,10 @@ export type IListFileRow = IGitDiffFromRow & {
 	basename: string;
 	subpath: string;
 };
+/**
+ * 小說列表項目類型
+ * Novel list item type
+ */
 export type IListNovelRow = IListFileRow[] & {
 	/**
 	 * 主資料夾 ID
@@ -48,12 +59,24 @@ export type IListNovelRow = IListFileRow[] & {
 	 */
 	readonly novelID: string;
 };
+/**
+ * 主資料夾列表類型
+ * Main folder list type
+ */
 export type IListMain = {
 	[pathMain: string]: IListMainRow;
 };
+/**
+ * 主資料夾列表項目類型
+ * Main folder list item type
+ */
 export type IListMainRow = {
 	[novelID: string]: IListNovelRow;
 };
+/**
+ * 選項介面
+ * Options interface
+ */
 export interface IOptions {
 	/**
 	 * 檢查路徑
@@ -70,6 +93,10 @@ export interface IOptions {
 	 */
 	targetTree: string;
 }
+/**
+ * 小說差異日誌介面
+ * Novel diff log interface
+ */
 export interface INovelDiffFromLog extends IOptions {
 	/**
 	 * 回傳列表

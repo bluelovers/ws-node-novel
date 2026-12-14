@@ -1,59 +1,58 @@
 "use strict";
 
-var e = require("git-diff-from"), t = require("upath2"), a = require("tslib"), r = require("@lazy-array/array-hyper-unique-decorator");
+Object.defineProperty(exports, "__esModule", {
+  value: !0
+});
+
+var e = require("git-diff-from"), r = require("upath2"), t = require("array-hyper-unique");
 
 class NovelDiffFromLogParser {
   constructor(e) {
     this.data = e;
   }
   filterPathMains(e) {
-    return this.pathMains().filter((t => e(t, this.data.list[t]))).reduce(((e, t) => (e[t] = this.data.list[t], 
-    e)), {});
+    return this.pathMains().filter(r => e(r, this.data.list[r])).reduce((e, r) => (e[r] = this.data.list[r], 
+    e), {});
   }
   pathMains() {
-    return Object.keys(this.data.list);
+    return t.array_unique(Object.keys(this.data.list));
   }
   novelIDs() {
-    return NovelDiffFromLogParser.novelIDs(this.data.list);
+    return t.array_unique(NovelDiffFromLogParser.novelIDs(this.data.list));
   }
   files(e) {
-    return NovelDiffFromLogParser.files(this.data.list, e);
+    return t.array_unique(NovelDiffFromLogParser.files(this.data.list, e));
   }
   static novelIDs(e) {
-    return Object.values(e).reduce(((e, t) => (e.push(...Object.keys(t)), e)), []);
+    return t.array_unique(Object.values(e).reduce((e, r) => (e.push(...Object.keys(r)), 
+    e), []));
   }
-  static filterFiles(e, t) {
-    return e.filter(t);
+  static filterFiles(e, r) {
+    return e.filter(r);
   }
-  static files(e, t) {
-    let a = Object.values(e).reduce(((e, t) => (Object.values(t).forEach((t => {
-      t.forEach((t => e.push(t)));
-    })), e)), []);
-    return t ? NovelDiffFromLogParser.filterFiles(a, t) : a;
+  static files(e, r) {
+    let i = t.array_unique(Object.values(e).reduce((e, r) => (Object.values(r).forEach(r => {
+      r.forEach(r => e.push(r));
+    }), e), []));
+    return r ? NovelDiffFromLogParser.filterFiles(i, r) : i;
   }
 }
 
-a.__decorate([ r.ArrayUniqueDecorator(), a.__metadata("design:type", Function), a.__metadata("design:paramtypes", []), a.__metadata("design:returntype", void 0) ], NovelDiffFromLogParser.prototype, "pathMains", null), 
-a.__decorate([ r.ArrayUniqueDecorator(), a.__metadata("design:type", Function), a.__metadata("design:paramtypes", []), a.__metadata("design:returntype", void 0) ], NovelDiffFromLogParser.prototype, "novelIDs", null), 
-a.__decorate([ r.ArrayUniqueDecorator(), a.__metadata("design:type", Function), a.__metadata("design:paramtypes", [ Function ]), a.__metadata("design:returntype", void 0) ], NovelDiffFromLogParser.prototype, "files", null), 
-a.__decorate([ r.ArrayUniqueDecorator(), a.__metadata("design:type", Function), a.__metadata("design:paramtypes", [ Object ]), a.__metadata("design:returntype", void 0) ], NovelDiffFromLogParser, "novelIDs", null), 
-a.__decorate([ r.ArrayUniqueDecorator(), a.__metadata("design:type", Function), a.__metadata("design:paramtypes", [ Object, Function ]), a.__metadata("design:returntype", void 0) ], NovelDiffFromLogParser, "files", null);
+const i = 5, a = "origin/master";
 
-const o = 5, i = "origin/master";
-
-module.exports = function novelDiffFromLog(a) {
-  let {targetTree: r = i, novelRoot: n = process.cwd(), baseHash: s = o} = a;
-  n = t.resolve(n);
-  let l = e.gitDiffFrom(s, r, {
-    cwd: n
+function novelDiffFromLog(t) {
+  let {targetTree: o = a, novelRoot: s = process.cwd(), baseHash: l = i} = t;
+  s = r.resolve(s);
+  let n = e.gitDiffFrom(l, o, {
+    cwd: s
   }), u = {
-    novelRoot: n,
-    baseHash: s,
-    targetTree: r,
+    novelRoot: s,
+    baseHash: l,
+    targetTree: o,
     list: {},
     range: {
-      from: l.from,
-      to: l.to
+      from: n.from,
+      to: n.to
     },
     count: {
       main: 0,
@@ -61,31 +60,34 @@ module.exports = function novelDiffFromLog(a) {
       file: 0
     }
   };
-  return l.length && (u.list = l.reduce((function(e, t) {
-    let a = t.path.split(/[\\\/]/);
-    if (a.length > 2) {
-      let o = a[0], i = a[1], n = a[a.length - 1], s = a.slice(2).join("/");
-      var r;
-      e[o] || u.count.main++, e[o] = e[o] || {}, e[o][i] || u.count.novel++, null == e[o][i] && ((r = e[o])[i] || (r[i] = []), 
-      Object.defineProperties(e[o][i], {
+  return n.length && (u.list = n.reduce(function(e, r) {
+    let t = r.path.split(/[\\\/]/);
+    if (t.length > 2) {
+      let a = t[0], o = t[1], s = t[t.length - 1], l = t.slice(2).join("/");
+      var i;
+      e[a] || u.count.main++, e[a] = e[a] || {}, e[a][o] || u.count.novel++, null == e[a][o] && ((i = e[a])[o] || (i[o] = []), 
+      Object.defineProperties(e[a][o], {
         pathMain: {
           enumerable: !1,
           configurable: !1,
-          get: () => o
+          get: () => a
         },
         novelID: {
           enumerable: !1,
           configurable: !1,
-          get: () => i
+          get: () => o
         }
-      })), e[o][i].push(Object.assign(t, {
-        pathMain: o,
-        novelID: i,
-        basename: n,
-        subpath: s
+      })), e[a][o].push(Object.assign(r, {
+        pathMain: a,
+        novelID: o,
+        basename: s,
+        subpath: l
       })), u.count.file++;
     }
     return e;
-  }), {})), u;
-};
+  }, {})), u;
+}
+
+exports.NovelDiffFromLogParser = NovelDiffFromLogParser, exports.default = novelDiffFromLog, 
+exports.novelDiffFromLog = novelDiffFromLog;
 //# sourceMappingURL=index.cjs.production.min.cjs.map
