@@ -1,0 +1,122 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@node-novel/marked-raw-object':
+        specifier: ^1.0.0
+        version: 1.0.0
+      crlf-normalize:
+        specifier: ^1.0.26
+        version: 1.0.26(ts-toolbelt@9.6.0)
+      deepmerge-plus:
+        specifier: ^4.0.1
+        version: 4.0.1(ts-toolbelt@9.6.0)
+      is-plain-object:
+        specifier: ^5.1.0
+        version: 5.1.0
+      marked:
+        specifier: <1 >=0.8.2
+        version: 0.8.2
+      moment:
+        specifier: ^2.31.0
+        version: 2.31.0
+      tslib:
+        specifier: ^2.9.1
+        version: 2.9.1
+
+packages:
+
+  '@node-novel/marked-raw-object@1.0.0':
+    resolution: {integrity: sha512-lZ5AlvrKmFPg14kGcVjY7axFAhi0n3hQ65PsKH0IKWhQh8nET7cOirssbHd/jmEGHKGlHEArqfR+1AGdx+dYrA==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
+
+  crlf-normalize@1.0.26:
+    resolution: {integrity: sha512-DwpOb11pdg1dlCjklq7Y911mJjn6kcrP81HCh4AZ6IDyQ5H7tc2qcSgMQNtVa2XB6Y04LvBwYLlFSKYEKGZPMA==}
+
+  deepmerge-plus@4.0.1:
+    resolution: {integrity: sha512-S41Cdwgdn8l/KrnFBAFW+GbN1Du9atXIW0mLa9xDAngGeOl/ktpauO790sAGzdh8RTp/ThrBNFzHtmQ/kLVpCQ==}
+
+  is-mergeable-object@1.1.1:
+    resolution: {integrity: sha512-CPduJfuGg8h8vW74WOxHtHmtQutyQBzR+3MjQ6iDHIYdbOnm1YC7jv43SqCoU8OPGTJD4nibmiryA4kmogbGrA==}
+
+  is-plain-object@5.1.0:
+    resolution: {integrity: sha512-bUi/yjmtKYcRVUtWRGr0UA6xEFh2I6zWUwMrUXB3s7bmYCaZ8a+0ZsTRkrawh/mzlSD1Y0Ph8bp/U+TvBpWDNw==}
+    engines: {node: '>=0.10.0'}
+
+  marked@0.8.2:
+    resolution: {integrity: sha512-EGwzEeCcLniFX51DhTpmTom+dSA/MG/OBUDjnWtHbEnjAH180VzUeAw+oE4+Zv+CoYBWyRlYOTR0N8SO9R1PVw==}
+    engines: {node: '>= 8.16.2'}
+    hasBin: true
+
+  moment@2.31.0:
+    resolution: {integrity: sha512-0acOTfMiWOheYS4eoWb80yYMb/JLvVv9SHbs2PehaDzfUG0Bw855SKyk0IKTnPGa5+U2bmi3W68l1+sGLX/pvw==}
+
+  ts-toolbelt@9.6.0:
+    resolution: {integrity: sha512-nsZd8ZeNUzukXPlJmTBwUAuABDe/9qtVDelJeT/qW0ow3ZS3BsQJtNkan1802aM9Uf68/Y8ljw86Hu0h5IUW3w==}
+
+  ts-type@3.0.28:
+    resolution: {integrity: sha512-QOApsHmVcxra4Ue4r6brDLriB6lcIC4onZyJAcMOWrVw2ZPRApadR5tVfHwpRbGfkKYICUQP6m9H2StCVvd56w==}
+    peerDependencies:
+      ts-toolbelt: ^9.6.0
+
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
+  typedarray-dts@1.0.0:
+    resolution: {integrity: sha512-Ka0DBegjuV9IPYFT1h0Qqk5U4pccebNIJCGl8C5uU7xtOs+jpJvKGAY4fHGK25hTmXZOEUl9Cnsg5cS6K/b5DA==}
+
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
+snapshots:
+
+  '@node-novel/marked-raw-object@1.0.0': {}
+
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
+
+  crlf-normalize@1.0.26(ts-toolbelt@9.6.0):
+    dependencies:
+      ts-type: 3.0.28(ts-toolbelt@9.6.0)
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  deepmerge-plus@4.0.1(ts-toolbelt@9.6.0):
+    dependencies:
+      is-mergeable-object: 1.1.1
+      ts-type: 3.0.28(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  is-mergeable-object@1.1.1: {}
+
+  is-plain-object@5.1.0: {}
+
+  marked@0.8.2: {}
+
+  moment@2.31.0: {}
+
+  ts-toolbelt@9.6.0: {}
+
+  ts-type@3.0.28(ts-toolbelt@9.6.0):
+    dependencies:
+      '@types/node': 26.6.12
+      ts-toolbelt: 9.6.0
+      tslib: 2.9.1
+      typedarray-dts: 1.0.0
+
+  tslib@2.9.1: {}
+
+  typedarray-dts@1.0.0: {}
+
+  undici-types@8.9.0: {}
