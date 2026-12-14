@@ -39,7 +39,7 @@
     "test:tsc:all": "node --run test:tsc && node --run test:tsc:sub",
     "test:tsc:sub": "cd test && tsc --noEmit & echo Type checking completed (test)",
     "test:tsd": "ynpx tsd",
-    "build-cache": "ts-node ./test/script/cache.ts",
+    "build-cache": "tsx ./test/script/cache.ts",
     "npm:publish": "npm publish",
     "npm:publish:lerna": "npx lerna publish --yes --cd-version patch",
     "preversion": "pnpm run test",
